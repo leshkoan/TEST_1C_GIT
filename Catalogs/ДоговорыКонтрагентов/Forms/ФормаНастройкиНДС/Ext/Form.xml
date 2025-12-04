@@ -1,0 +1,349 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.1">
+	<AutoTitle>false</AutoTitle>
+	<CommandBarLocation>Bottom</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<HorizontalAlign>Right</HorizontalAlign>
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаКнопкаОК" id="38">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.КомандаОК</CommandName>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>ОК</v8:content>
+					</v8:item>
+				</Title>
+				<ExtendedTooltip name="ФормаКнопкаОКРасширеннаяПодсказка" id="39"/>
+			</Button>
+			<Button name="ФормаКомандаОтмена" id="40">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.КомандаОтмена</CommandName>
+				<ExtendedTooltip name="ФормаКомандаОтменаРасширеннаяПодсказка" id="41"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="ГруппаСтраницыНДС" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>НДС</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>НДС</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>None</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаСтраницыНДСExtendedTooltip" id="2"/>
+			<ChildItems>
+				<Page name="ГруппаСтраницаНДССАвансов" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>НДС с авансов</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>НДС с авансов</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаНДССАвансовExtendedTooltip" id="4"/>
+					<ChildItems>
+						<CheckBoxField name="РегистрироватьСФНаАвансВСоответствииСУчетнойПолитикой" id="7">
+							<DataPath>РегистрироватьСФНаАвансВСоответствииСУчетнойПолитикой</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="РегистрироватьСФНаАвансВСоответствииСУчетнойПолитикойКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="РегистрироватьСФНаАвансВСоответствииСУчетнойПолитикойExtendedTooltip" id="9"/>
+							<Events>
+								<Event name="OnChange">РегистрироватьСФНаАвансВСоответствииСУчетнойПолитикойПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<Pages name="ГруппаСтраницыСФНаАванс" id="10">
+							<EnableContentChange>true</EnableContentChange>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Порядок регистрации счетов-фактур на аванс</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Порядок регистрации счетов-фактур на аванс</v8:content>
+								</v8:item>
+							</ToolTip>
+							<PagesRepresentation>None</PagesRepresentation>
+							<ExtendedTooltip name="ГруппаСтраницыСФНаАвансExtendedTooltip" id="11"/>
+							<ChildItems>
+								<Page name="ГруппаРегистрацияСФВСоответствииСУчетнойПолитикой" id="12">
+									<EnableContentChange>true</EnableContentChange>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Регистрация счетов-фактур в соответствии с учетной политикой</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Регистрация счетов-фактур в соответствии с учетной политикой</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<ExtendedTooltip name="ГруппаРегистрацияСФВСоответствииСУчетнойПолитикойExtendedTooltip" id="13"/>
+									<ChildItems>
+										<LabelDecoration name="ДекорацияРегистрацияСФВСоответствииСУчетнойПолитикой" id="14">
+											<SkipOnInput>false</SkipOnInput>
+											<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Для указания особого порядка регистрации счетов-фактур на аванс по договору снимите установленный флажок.</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияРегистрацияСФВСоответствииСУчетнойПолитикойКонтекстноеМеню" id="15"/>
+											<ExtendedTooltip name="ДекорацияРегистрацияСФВСоответствииСУчетнойПолитикойExtendedTooltip" id="16"/>
+										</LabelDecoration>
+									</ChildItems>
+								</Page>
+								<Page name="ГруппаРегистрироватьСФВОсобомПорядке" id="17">
+									<EnableContentChange>true</EnableContentChange>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Регистрировать счета-фактуры в особом порядке</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Регистрировать счета-фактуры в особом порядке</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<ExtendedTooltip name="ГруппаРегистрироватьСФВОсобомПорядкеExtendedTooltip" id="18"/>
+									<ChildItems>
+										<InputField name="ПорядокРегистрацииСчетовФактурНаАвансПоДоговору" id="19">
+											<DataPath>ПорядокРегистрацииСчетовФактурНаАвансПоДоговору</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Порядок регистрации счетов-фактур</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Left</TitleLocation>
+											<DropListWidth>59</DropListWidth>
+											<ContextMenu name="ПорядокРегистрацииСчетовФактурНаАвансПоДоговоруКонтекстноеМеню" id="20"/>
+											<ExtendedTooltip name="ПорядокРегистрацииСчетовФактурНаАвансПоДоговоруExtendedTooltip" id="21"/>
+										</InputField>
+									</ChildItems>
+								</Page>
+							</ChildItems>
+						</Pages>
+						<InputField name="НаименованиеДляСчетаФактурыНаАванс" id="22">
+							<DataPath>НаименованиеДляСчетаФактурыНаАванс</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Обобщенное наименование товаров
+для счета-фактуры на аванс</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Left</TitleLocation>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Обобщенное наименование товаров для счета-фактуры на аванс</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ContextMenu name="НаименованиеДляСчетаФактурыНаАвансКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="НаименованиеДляСчетаФактурыНаАвансExtendedTooltip" id="24"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтраницаНДСПоНалоговомуАгенту" id="25">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>НДС в качестве налогового агента</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>НДС в качестве налогового агента</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСтраницаНДСПоНалоговомуАгентуExtendedTooltip" id="26"/>
+					<ChildItems>
+						<CheckBoxField name="УчетАгентскогоНДС" id="29">
+							<DataPath>УчетАгентскогоНДС</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Организация выступает в качестве налогового агента по уплате НДС</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УчетАгентскогоНДСКонтекстноеМеню" id="30"/>
+							<ExtendedTooltip name="УчетАгентскогоНДСExtendedTooltip" id="31"/>
+							<Events>
+								<Event name="OnChange">УчетАгентскогоНДСПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<InputField name="ВидАгентскогоДоговора" id="32">
+							<DataPath>ВидАгентскогоДоговора</DataPath>
+							<DropListWidth>40</DropListWidth>
+							<ContextMenu name="ВидАгентскогоДоговораКонтекстноеМеню" id="33"/>
+							<ExtendedTooltip name="ВидАгентскогоДоговораExtendedTooltip" id="34"/>
+						</InputField>
+						<InputField name="НаименованиеДляСчетаФактурыНалоговогоАгента" id="35">
+							<DataPath>НаименованиеДляСчетаФактурыНаАванс</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Обобщенное наименование товаров
+для счета-фактуры налогового агента</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Left</TitleLocation>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Обобщенное наименование товаров для счета-фактуры налогового агента</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ContextMenu name="НаименованиеДляСчетаФактурыНалоговогоАгентаКонтекстноеМеню" id="36"/>
+							<ExtendedTooltip name="НаименованиеДляСчетаФактурыНалоговогоАгентаExtendedTooltip" id="37"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="РегистрироватьСФНаАвансВСоответствииСУчетнойПолитикой" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Регистрировать счета-фактуры на аванс в порядке, соответствующем учетной политике</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПорядокРегистрацииСчетовФактурНаАвансПоДоговору" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Порядок регистрации счетов фактур на аванс по договору</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ПорядокРегистрацииСчетовФактурНаАванс</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="НаименованиеДляСчетаФактурыНаАванс" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наименование для счета фактуры на аванс</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="УчетАгентскогоНДС" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Учет агентского НДС</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидАгентскогоДоговора" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид агентского договора</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ВидыАгентскихДоговоров</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтоДоговорРеализации" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Это договор реализации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидДоговора" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид договора</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ВидыДоговоровКонтрагентов</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="КомандаОК" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда ОК</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда ОК</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КомандаОК</Action>
+		</Command>
+		<Command name="КомандаОтмена" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отмена</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда отмена</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КомандаОтмена</Action>
+		</Command>
+	</Commands>
+</Form>

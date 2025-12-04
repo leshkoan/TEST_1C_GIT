@@ -1,0 +1,384 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<informationReferences>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:lector:/http://its.1c.ru/lector" name="1С:Лекторий" helpText="1С:Лекторий" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ИнформационныйЦентр" versionFrom="" versionTo="" weight="97"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:lawmonitor:/http://v8.1c.ru/lawmonitor" name="Мониторинг изменений законодательства" helpText="Монитор законодательства" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ИнформационныйЦентр" versionFrom="" versionTo="" weight="94"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://buh.1c.ru" name="BUH.RU" helpText="Новости бухучета и налогообложения" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ИнформационныйЦентр" versionFrom="" versionTo="" weight="96"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:meth_consult:/http://its.1c.ru/section/consult" name="Отвечает аудитор" helpText="Ответы на актуальные вопросы" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ИнформационныйЦентр" versionFrom="" versionTo="" weight="92"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:forumbuhru:/http://buh.ru/forum/" name="Бухгалтерский форум на BUH.RU" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ИнформационныйЦентр" versionFrom="" versionTo="" weight="95"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:bp8doc:/http://its.1c.ru/db/bp8doc" name="Руководство по ведению учета" helpText="Бухгалтерия предприятия 3.0. Руководство по ведению учета" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ИнформационныйЦентр" versionFrom="" versionTo="" weight="99"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://www.1c.ru" name="Новости фирмы 1С" helpText="Новости на сейте www.1c.ru" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ИнформационныйЦентр" versionFrom="" versionTo="" weight="93"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru" name="ИТС. Методическая информация" helpText="Методики, статьи, законодательство" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ИнформационныйЦентр" versionFrom="" versionTo="" weight="98"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://www.its.1c.ru/db/metod81#content:5315:1" name="Статьи затрат по взносам с ФОТ" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ЖурналДокументов.НачислениеЗарплаты.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5271:1" name="Отражение доходов физических лиц, не связанных с оплатой труда" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ЖурналДокументов.НачислениеЗарплаты.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5503:1" name="Особенности подсистемы учета зарплаты и кадров 1С:Бухгалтерии 8, ред. 3.0" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ЖурналДокументов.НачислениеЗарплаты.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/calchlp#content:58:1" name="Калькулятор расчета отпускных" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ЖурналДокументов.НачислениеЗарплаты.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5653:1" name="Отражение переплаты по взносам ПФР в 2014" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ЖурналДокументов.НачислениеЗарплаты.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/staff1c#content:33703:4" name="Удержание по исполнительному листу (алименты)" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ЖурналДокументов.НачислениеЗарплаты.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/staff1c#content:33670:4" name="Компенсация за использование имущества работников" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ЖурналДокументов.НачислениеЗарплаты.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/staff1c#content:33667:4" name="Как отразить оплату по договору подряда" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ЖурналДокументов.НачислениеЗарплаты.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/staff1c#content:34400:4" name="Как рассчитать компенсацию за задержку зарплаты" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ЖурналДокументов.НачислениеЗарплаты.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/calchlp#content:52:1" name="Калькулятор расчета больничных" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ЖурналДокументов.НачислениеЗарплаты.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5527:1" name="Округление налогов" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.ЗакрытиеМесяца.Форма.Форма" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5405:1" name="Заполнение и расшифровка показателей декларации по налогу на прибыль" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.ОбщиеОбъектыРегламентированнойОтчетности.Форма.УправлениеОтчетностью" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5626:1" name="Актуальные вопросы подготовки и отправки регламентированной отчетности" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.ОбщиеОбъектыРегламентированнойОтчетности.Форма.УправлениеОтчетностью" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/clip8?clip=1c_otchetnost%2ffns" name="Как отправить отчетность в ФНС?" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.ОбщиеОбъектыРегламентированнойОтчетности.Форма.УправлениеОтчетностью" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5433:1" name="Хранение ключей электронной подписи в &quot;облаке&quot;" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.ОбщиеОбъектыРегламентированнойОтчетности.Форма.УправлениеОтчетностью" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5430:1" name="Заполнение форм статистической отчетности" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.ОбщиеОбъектыРегламентированнойОтчетности.Форма.УправлениеОтчетностью" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5502:1" name="Онлайн-проверка регламентированных отчетов" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.ОбщиеОбъектыРегламентированнойОтчетности.Форма.УправлениеОтчетностью" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5622:1" name="Подключение внешних регламентированных отчетов" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.ОбщиеОбъектыРегламентированнойОтчетности.Форма.УправлениеОтчетностью" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/staff1c#content:34480:4" name="Подготовка квартальной отчетности о страховом стаже и взносах" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.ПодготовкаКвартальнойОтчетностиВПФР.Форма.КвартальнаяОтчетностьВПФР" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://www.its.1c.ru/db/staff1c#content:34431:1" name="Порядок подготовки комплекта отчетности для сдачи в ПФР" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.ПодготовкаКвартальнойОтчетностиВПФР.Форма.КвартальнаяОтчетностьВПФР" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5653:1" name="Отражение переплаты по взносам ПФР в 2014" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.ПодготовкаКвартальнойОтчетностиВПФР.Форма.КвартальнаяОтчетностьВПФР" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/clip8?clip=1c_otchetnost%2fpfr" name="Как отправить отчетность в ПФР?" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.ПодготовкаКвартальнойОтчетностиВПФР.Форма.КвартальнаяОтчетностьВПФР" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:meth_cnt_5180:/http://its.1c.ru/db/metod81%23content:5180:1" name="Как подготовить уведомление по контролируемым сделкам" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.ПомощникПодготовкиУведомленияОКонтролируемыхСделках.Форма.Форма" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5375:1" name="Прямой обмен с банком" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ЖурналДокументов.БанковскиеВыписки.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:meth_cnt_4941:/http://its.1c.ru/bmk/bp30/bank_statements" name="Как работать с выпиской банка" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ЖурналДокументов.БанковскиеВыписки.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5271:1" name="Отражение доходов физических лиц, не связанных с оплатой труда" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ЖурналДокументов.ДокументыПоНДФЛ.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:meth_cnt_4854:/http://its.1c.ru/bmk/bp30/residual_input" name="Как ввести начальные остатки" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.ВводНачальныхОстатков.Форма.ФормаДокумента" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5620:1" name="Ввод остатков для целей учета НДС" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.ВводНачальныхОстатков.Форма.НДСПоПриобретеннымЦенностям" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:meth_cnt_4854:/http://its.1c.ru/bmk/bp30/residual_input" name="Как ввести начальные остатки" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.ВводНачальныхОстатков.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5499:1" name="Выплата заработной платы через банк" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ВедомостьНаВыплатуЗарплатыВБанк.Форма.ФормаДокумента" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5499:1" name="Выплата заработной платы через банк" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ВедомостьНаВыплатуЗарплатыВБанк.Форма.ФормаДокумента" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5499:1" name="Выплата заработной платы через банк" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ВедомостьНаВыплатуЗарплатыВБанк.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5499:1" name="Выплата заработной платы через банк" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ВедомостьНаВыплатуЗарплатыВБанк.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5617:1" name="Возврат качественного товара поставщику" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ВозвратТоваровОтПокупателя.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5617:1" name="Возврат качественного товара поставщику" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ВозвратТоваровПоставщику.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/accusn#content:444:3" name="Как заполнить IV раздел КУДиР" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ЗаписьКУДиР.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/accusn#content:444:3" name="Как заполнить IV раздел КУДиР" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ЗаписьКУДиР.Форма.ФормаДокумента" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:meth_cnt_5198:/http://its.1c.ru/db/metod81%23content:5198:1" name="Методика учета продаж по комиссионному договору" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ОтчетКомиссионераОПродажах.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:meth_cnt_5198:/http://its.1c.ru/db/metod81%23content:5198:1" name="Методика учета продаж по комиссионному договору" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ОтчетКомитентуОПродажах.Форма.ФормаДокументаОПродажах" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:meth_cnt_5187:/http://its.1c.ru/db/metod81%23content:5187:1" name="Методика учета закупок по комиссионному договору" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ОтчетКомитентуОПродажах.Форма.ФормаДокументаОЗакупках" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:meth_cnt_5198:/http://its.1c.ru/db/metod81%23content:5198:1" name="Методика учета продаж по комиссионному договору" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ОтчетКомитентуОПродажах.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:meth_cnt_5187:/http://its.1c.ru/db/metod81%23content:5187:1" name="Методика учета закупок по комиссионному договору" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ОтчетКомитентуОПродажах.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5328:1" name="Корректировка закупки услуг по договору комиссии" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ОтчетКомитентуОПродажах.Форма.ФормаДокументаОЗакупках" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://www.its.1c.ru/db/metod81#content:3140:1" name="Сравнение способов учета товаров в розничной торговле" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ОтчетОРозничныхПродажах.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/payorder#content:393:1" name="Примеры составления платежных поручений на перечисление налогов" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ПлатежноеПоручение.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5650:1" name="Указание КПП в платежных поручениях" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ПлатежноеПоручение.Форма.ФормаДокумента" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/bmk/bp30/taxpayment2014" name="Оформление платежных поручений по уплате налогов с 2014 года" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ПлатежноеПоручение.Форма.ФормаДокумента" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5633:1" name="Поступление товаров по ставке &quot;Без НДС&quot;" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ПоступлениеТоваровУслуг.Форма.ФормаДокументаУслуги" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5633:1" name="Поступление товаров по ставке &quot;Без НДС&quot;" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ПоступлениеТоваровУслуг.Форма.ФормаДокументаТовары" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5633:1" name="Поступление товаров по ставке &quot;Без НДС&quot;" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ПоступлениеТоваровУслуг.Форма.ФормаДокументаОбщая" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5633:1" name="Поступление товаров по ставке &quot;Без НДС&quot;" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ПоступлениеТоваровУслуг.Форма.ФормаДокумента" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/hoosn#content:370:1" name="Упрощенный способ ввода документов поступления (реализации) услуг" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ПоступлениеТоваровУслуг.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5332:1" name="Как настроить счета расчетов с контрагентами" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ПоступлениеТоваровУслуг.Форма.ФормаРедактированияСтрокиУслуги" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/hoosn#content:369:1" name="Упрощенный способ ввода документов поступления (реализации) товаров " helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ПоступлениеТоваровУслуг.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5331:1" name="Как настроить счета учета номенклатуры" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ПоступлениеТоваровУслуг.Форма.ФормаРедактированияСтрокиТоварыУслуги" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://www.its.1c.ru/db/hoosn#content:334:3" name="Налог на имущество в 2013" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ПринятиеКУчетуОС.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/hoosn#content:369:1" name="Упрощенный способ ввода документов поступления (реализации) товаров " helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.РеализацияТоваровУслуг.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/hoosn#content:370:1" name="Упрощенный способ ввода документов поступления (реализации) услуг" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.РеализацияТоваровУслуг.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/updoc" name="Как использовать универсальный передаточный документ" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.РеализацияТоваровУслуг.Форма.ФормаДокументаТовары" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/updoc" name="Как использовать универсальный передаточный документ" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.РеализацияТоваровУслуг.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/updoc" name="Как использовать универсальный передаточный документ" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.РеализацияТоваровУслуг.Форма.ФормаДокументаУслуги" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/updoc" name="Как использовать универсальный передаточный документ" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.РеализацияТоваровУслуг.Форма.ФормаДокументаОбщая" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/updoc" name="Как использовать универсальный передаточный документ" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.РеализацияТоваровУслуг.Форма.ФормаДокумента" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:meth_cnt_4986:/http://its.1c.ru/bmk/bp30/responsible_persons" name="Как вывести ответственных лиц организации в документах" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.РеализацияТоваровУслуг.Форма.ФормаДокумента" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5644:1" name="Списание входящего НДС" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.СписаниеНДС.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5644:1" name="Списание входящего НДС" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.СписаниеНДС.Форма.ФормаДокумента" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:3661:1" name="Материальные расходы" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.ТребованиеНакладная.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:3853:1" name="Встречный выпуск" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Документ.УстановкаПорядкаЗакрытияПодразделений.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:4035:1" name="Учет производства по номенклатурным группам" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Справочник.НоменклатурныеГруппы.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5518:1" name="Заполнение кодов ОКТМО с 2014 года" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Справочник.Организации.Форма.ФормаОрганизации" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5518:1" name="Заполнение кодов ОКТМО с 2014 года" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Справочник.Организации.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://www.its.1c.ru/db/hoosn#content:334:3" name="Налог на имущество в 2013" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Справочник.ОсновныеСредства.Форма.ФормаЭлемента" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://www.its.1c.ru/db/hoosn#content:334:3" name="Налог на имущество в 2013" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Справочник.ОсновныеСредства.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5516:1" name="Заполнение кодов ОКТМО с 2014 года" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Справочник.РегистрацииВНалоговомОргане.Форма.ФормаЭлемента" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5662:1" name="Загрузка из пакета обмена" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Справочник.СканированныеДокументыДляПередачиВЭлектронномВиде.Форма.ФормаВыбора" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5662:1" name="Загрузка из пакета обмена" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Справочник.СканированныеДокументыДляПередачиВЭлектронномВиде.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5503:1" name="Особенности подсистемы учета зарплаты и кадров 1С:Бухгалтерии 8, ред. 3.0" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Справочник.Сотрудники.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:meth_cnt_4990:/http://its.1c.ru/bmk/bp30/staff_docs_print" name="Как работать с кадровыми документами" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Справочник.Сотрудники.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:meth_cnt_4990:/http://its.1c.ru/bmk/bp30/staff_docs_print" name="Как работать с кадровыми документами" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Справочник.Сотрудники.Форма.ФормаЭлемента" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:4020:1" name="Методика списания общепроизводственных и общехозяйственных расходов" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Справочник.СписокСтатейЗатратВключенныхВБазуРаспределенияКосвенныхРасходов.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:3853:1" name="Встречный выпуск" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="РегистрСведений.ВстречныйВыпускПродукцииУслуг.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5618:1" name="Заполнение графы &quot;Дата оплаты&quot;  в регистрах НДС" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="РегистрСведений.ЖурналУчетаСчетовФактур.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:4020:1" name="Методика списания общепроизводственных и общехозяйственных расходов" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="РегистрСведений.МетодыРаспределенияКосвенныхРасходовОрганизаций.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5516:1" name="Заполнение кодов ОКТМО с 2014 года" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="РегистрСведений.РегистрацияЗемельныхУчастков.Форма.ФормаЗаписи" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5516:1" name="Заполнение кодов ОКТМО с 2014 года" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="РегистрСведений.СтавкиНалогаНаИмуществоПоОтдельнымОсновнымСредствам.Форма.ФормаЗаписи" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://v8.1c.ru/cnt.jsp/:meth_cnt_5163:/http://its.1c.ru/db/metod81%23content:5163:1" name="Методика перехода с УСН на ОСН" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="РегистрСведений.УчетнаяПолитикаОрганизаций.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:3654:1" name="Раздельный учет расходов по видам деятельности, облагаемым и не облагаемым налогом на прибыль" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="РегистрСведений.УчетнаяПолитикаОрганизаций.Форма.ФормаСписка" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5649:1" name="Настройка форм стандартных отчетов под требования пользователя" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.КарточкаСубконто.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5649:1" name="Настройка форм стандартных отчетов под требования пользователя" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.КарточкаСчета.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5618:1" name="Заполнение графы &quot;Дата оплаты&quot;  в регистрах НДС" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.КнигаПокупок.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5618:1" name="Заполнение графы &quot;Дата оплаты&quot;  в регистрах НДС" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.КнигаПродаж.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/accusn#content:444:3" name="Как заполнить IV раздел КУДиР" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.КнигаУчетаДоходовИРасходов.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5649:1" name="Настройка форм стандартных отчетов под требования пользователя" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.ОборотноСальдоваяВедомость.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5649:1" name="Настройка форм стандартных отчетов под требования пользователя" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.ОборотноСальдоваяВедомостьПоСчету.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5649:1" name="Настройка форм стандартных отчетов под требования пользователя" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.ОборотыСчета.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://www.its.1c.ru/db/xarotch#content:2602:1" name="Основные положения по составлению бухгалтерской отчетности" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.РегламентированныйОтчетБухОтчетность.Форма.ОсновнаяФорма" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://www.its.1c.ru/db/xarotch#content:2739:2" name="Как составить бухгалтерскую отчетность" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.РегламентированныйОтчетБухОтчетность.Форма.ОсновнаяФорма" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:3853:1" name="Встречный выпуск" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.СправкаРасчетКалькуляцияСебестоимости.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:4035:1" name="Учет производства по номенклатурным группам" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.СправкаРасчетКалькуляцияСебестоимости.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:3851:1" name="Многопередельное производство" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.СправкаРасчетКалькуляцияСебестоимости.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:3323:1" name="Расчет себестоимости продукции" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.СправкаРасчетКалькуляцияСебестоимости.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:4020:1" name="Методика списания общепроизводственных и общехозяйственных расходов" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.СправкаРасчетРаспределенияКосвенныхРасходов.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:3323:1" name="Расчет себестоимости продукции" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.СправкаРасчетРаспределенияКосвенныхРасходов.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:3853:1" name="Встречный выпуск" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.СправкаРасчетРаспределенияКосвенныхРасходов.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:3853:1" name="Встречный выпуск" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.СправкаРасчетСебестоимостиПродукции.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:3851:1" name="Многопередельное производство" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.СправкаРасчетСебестоимостиПродукции.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:3323:1" name="Расчет себестоимости продукции" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.СправкаРасчетСебестоимостиПродукции.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:4035:1" name="Учет производства по номенклатурным группам" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Отчет.СправкаРасчетСебестоимостиПродукции.Форма.ФормаОтчета" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5570:1" name="Учет страховых взносов индивидуальных предпринимателей" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.РасчетСтраховыхВзносовИП.Форма.ФиксированныеСтраховыеВзносы" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5570:1" name="Учет страховых взносов индивидуальных предпринимателей" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="Обработка.РасчетСтраховыхВзносовИП.Форма.СтраховыеВзносыСДоходов" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5731:1" name="Обзор рабочего места 1С-Отчетности" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ОбщаяФорма.РегламентированнаяОтчетность" versionFrom="" versionTo="" weight="99"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5405:1" name="Заполнение и расшифровка показателей декларации по налогу на прибыль" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ОбщаяФорма.РегламентированнаяОтчетность" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5502:1" name="Онлайн-проверка регламентированных отчетов" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ОбщаяФорма.РегламентированнаяОтчетность" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/clip8?clip=1c_otchetnost%2ffns" name="Как отправить отчетность в ФНС?" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ОбщаяФорма.РегламентированнаяОтчетность" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5622:1" name="Подключение внешних регламентированных отчетов" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ОбщаяФорма.РегламентированнаяОтчетность" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5433:1" name="Хранение ключей электронной подписи в &quot;облаке&quot;" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ОбщаяФорма.РегламентированнаяОтчетность" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5430:1" name="Заполнение форм статистической отчетности" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ОбщаяФорма.РегламентированнаяОтчетность" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/calendar" name="Календарь бухгалтера на ИТС" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ОбщаяФорма.РегламентированнаяОтчетность" versionFrom="" versionTo="" weight="100"/>
+	</reference>
+	<reference xmlns="http://www.1c.ru/SaaS/1.0/XMLSchema/ManageInfoCenter/InformationReferences" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="reference" namePredifined="" address="http://its.1c.ru/db/metod81#content:5626:1" name="Актуальные вопросы подготовки и отправки регламентированной отчетности" helpText="" dateFrom="0001-01-01T00:00:00" dateTo="0001-01-01T00:00:00">
+		<context tag="ОбщаяФорма.РегламентированнаяОтчетность" versionFrom="" versionTo="" weight="90"/>
+	</reference>
+</informationReferences>

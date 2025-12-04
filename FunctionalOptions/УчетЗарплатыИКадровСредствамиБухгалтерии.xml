@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.1">
+	<FunctionalOption uuid="9a3c3290-c5fd-45ad-b949-83a8ebb8c5b5">
+		<Properties>
+			<Name>УчетЗарплатыИКадровСредствамиБухгалтерии</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Учет зарплаты и кадров средствами 1С:Бухгалтерии</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<Location>Constant.УчетЗарплатыИКадровСредствамиБухгалтерии</Location>
+			<PrivilegedGetMode>true</PrivilegedGetMode>
+			<Content>
+				<xr:Object>Document.РасходныйКассовыйОрдер.Attribute.ПлатежнаяВедомость</xr:Object>
+				<xr:Object>Document.СписаниеСРасчетногоСчета.Attribute.НалоговыйПериод</xr:Object>
+				<xr:Object>Document.РасходныйКассовыйОрдер.TabularSection.ВыплатаЗаработнойПлаты</xr:Object>
+				<xr:Object>Document.СписаниеСРасчетногоСчета.TabularSection.ПеречислениеЗаработнойПлаты</xr:Object>
+				<xr:Object>Document.РасходныйКассовыйОрдер.TabularSection.ВыплатаДепонентов</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77СправочникиВидыНачислений</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77СправочникиТарифыСтраховыхВзносов</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77ДокументыНачислениеЗарплаты</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77ДокументыВедомостьНаВыплатуЗарплатыВКассу</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77ДокументыВедомостьНаВыплатуЗарплатыВБанк</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77ДокументыПриказОПриемеНаРаботу</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77ДокументыПриказОКадровыхИзменениях</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77ДокументыПриказОбИзмененииОкладов</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77ДокументыПриказОбУвольнении</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77ЖурналыДанныеПереданныеВПФР</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77ОтчетыДанныеРасчетаЗарплаты</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77ОтчетыНачисленныеНалогиСФОТ</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77ОтчетыКарточкаУчетаПоСтраховымВзносам</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77ОтчетыПодготовкаСведенийДляПФР</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77ОтчетыСправкиПоНДФЛ</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77ОтчетыРегистрНалоговогоУчетаПоНДФЛ</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77ОтчетыЗаявлениеДСВ1</xr:Object>
+				<xr:Object>CommonCommand.Интерфейс77ОтчетыПередачаЗаявленийДСВ1вПФР</xr:Object>
+				<xr:Object>InformationRegister.НастройкиУчетаЗарплаты.Resource.СписаниеДепонированныхСумм</xr:Object>
+				<xr:Object>CommonCommand.ПанельОтчетовКадровыйУчет82</xr:Object>
+				<xr:Object>CommonCommand.ПанельОтчетовЗарплата82</xr:Object>
+				<xr:Object>Document.ВводНачальныхОстатков.TabularSection.РасчетыПоЗаработнойПлате.Attribute.Сотрудник</xr:Object>
+			</Content>
+		</Properties>
+	</FunctionalOption>
+</MetaDataObject>

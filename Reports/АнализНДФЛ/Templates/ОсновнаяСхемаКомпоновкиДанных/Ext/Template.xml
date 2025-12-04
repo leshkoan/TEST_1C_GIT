@@ -1,0 +1,894 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Вычет</dataPath>
+			<field>Вычет</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вычет</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВычетМатпомощь</dataPath>
+			<field>ВычетМатпомощь</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вычет по мат. помощи</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Доход</dataPath>
+			<field>Доход</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Доход</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДоходМатпомощь</dataPath>
+			<field>ДоходМатпомощь</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Мат. помощь</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ИмущественныйВычет</dataPath>
+			<field>ИмущественныйВычет</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Имущественный вычет</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ИсчисленныйНДФЛ</dataPath>
+			<field>ИсчисленныйНДФЛ</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Исчисленный НДФЛ</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Период</dataPath>
+			<field>Период</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Месяц</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:periodNumber>1</dcscom:periodNumber>
+				<dcscom:periodType>Main</dcscom:periodType>
+			</role>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Формат</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">ДФ='МММ гггг'</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СтандартныйВычет</dataPath>
+			<field>СтандартныйВычет</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Стандартный вычет</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>УдержанныйНДФЛ</dataPath>
+			<field>УдержанныйНДФЛ</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удержанный НДФЛ</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>УплаченыйНДФЛ</dataPath>
+			<field>УплаченыйНДФЛ</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Уплаченый НДФЛ</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ФизическоеЛицо</dataPath>
+			<field>ФизическоеЛицо</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сотрудник</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+			<inputParameters>
+				<dcscor:item>
+					<dcscor:parameter>СвязиПараметровВыбора</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:ChoiceParameterLinks">
+						<dcscor:item>
+							<dcscor:choiceParameter>Отбор.ГоловнаяОрганизация</dcscor:choiceParameter>
+							<dcscor:value>ГоловнаяОрганизация</dcscor:value>
+							<dcscor:mode xmlns:d8p1="http://v8.1c.ru/8.1/data/enterprise" xsi:type="d8p1:LinkedValueChangeMode">Clear</dcscor:mode>
+						</dcscor:item>
+					</dcscor:value>
+				</dcscor:item>
+			</inputParameters>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ГоловнаяОрганизация</dataPath>
+			<field>ГоловнаяОрганизация</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Организация</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КУплатеНДФЛ</dataPath>
+			<field>КУплатеНДФЛ</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>НДФЛ к уплате </v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>РегистрацияВНалоговомОргане</dataPath>
+			<field>РегистрацияВНалоговомОргане</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ИФНС</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЗадолженностьПоНДФЛ</dataPath>
+			<field>ЗадолженностьПоНДФЛ</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Задолженность по НДФЛ</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	СведенияОДоходах.Период КАК Период,
+	СведенияОДоходах.ГоловнаяОрганизация,
+	СведенияОДоходах.ФизическоеЛицо,
+	СведенияОДоходах.РегистрацияВНалоговомОргане,
+	СУММА(СведенияОДоходах.СуммаДоходаОборот) КАК Доход,
+	СУММА(СведенияОДоходах.СуммаВычетаОборот) КАК Вычет,
+	СУММА(ВЫБОР
+			КОГДА СведенияОДоходах.КодДохода = ЗНАЧЕНИЕ(Справочник.ВидыДоходовНДФЛ.Код2760)
+					ИЛИ СведенияОДоходах.КодДохода = ЗНАЧЕНИЕ(Справочник.ВидыДоходовНДФЛ.Код2761)
+					ИЛИ СведенияОДоходах.КодДохода = ЗНАЧЕНИЕ(Справочник.ВидыДоходовНДФЛ.Код2762)
+				ТОГДА СведенияОДоходах.СуммаДоходаОборот
+			ИНАЧЕ 0
+		КОНЕЦ) КАК ДоходМатпомощь,
+	СУММА(ВЫБОР
+			КОГДА СведенияОДоходах.КодДохода = ЗНАЧЕНИЕ(Справочник.ВидыДоходовНДФЛ.Код2760)
+					ИЛИ СведенияОДоходах.КодДохода = ЗНАЧЕНИЕ(Справочник.ВидыДоходовНДФЛ.Код2761)
+					ИЛИ СведенияОДоходах.КодДохода = ЗНАЧЕНИЕ(Справочник.ВидыДоходовНДФЛ.Код2762)
+				ТОГДА СведенияОДоходах.СуммаВычетаОборот
+			ИНАЧЕ 0
+		КОНЕЦ) КАК ВычетМатпомощь
+ПОМЕСТИТЬ ВТСведенияОДоходахНДФЛ
+ИЗ
+	РегистрНакопления.СведенияОДоходахНДФЛ.Обороты(&amp;НачалоПериода, &amp;КонецПериода, МЕСЯЦ, ) КАК СведенияОДоходах
+
+СГРУППИРОВАТЬ ПО
+	СведенияОДоходах.Период,
+	СведенияОДоходах.ГоловнаяОрганизация,
+	СведенияОДоходах.ФизическоеЛицо,
+	СведенияОДоходах.РегистрацияВНалоговомОргане
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	СтандартныеВычеты.Период КАК Период,
+	СтандартныеВычеты.ГоловнаяОрганизация,
+	СтандартныеВычеты.ФизическоеЛицо,
+	СтандартныеВычеты.РегистрацияВНалоговомОргане КАК РегистрацияВНалоговомОргане,
+	СУММА(СтандартныеВычеты.СуммаОборот) КАК СтандартныйВычет
+ПОМЕСТИТЬ ВТСтандартныеВычеты
+ИЗ
+	РегистрНакопления.ПредоставленныеСтандартныеИСоциальныеВычетыНДФЛ.Обороты(&amp;НачалоПериода, &amp;КонецПериода, МЕСЯЦ, ) КАК СтандартныеВычеты
+
+СГРУППИРОВАТЬ ПО
+	СтандартныеВычеты.Период,
+	СтандартныеВычеты.ГоловнаяОрганизация,
+	СтандартныеВычеты.ФизическоеЛицо,
+	СтандартныеВычеты.РегистрацияВНалоговомОргане
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	НАЧАЛОПЕРИОДА(ИмущественныеВычеты.Период, МЕСЯЦ) КАК Период,
+	ИмущественныеВычеты.ГоловнаяОрганизация,
+	ИмущественныеВычеты.ФизическоеЛицо,
+	ИмущественныеВычеты.РегистрацияВНалоговомОргане КАК РегистрацияВНалоговомОргане,
+	СУММА(ИмущественныеВычеты.Сумма) КАК ИмущественныйВычет
+ПОМЕСТИТЬ ВТИмущественныеВычетыНДФЛ
+ИЗ
+	РегистрНакопления.ИмущественныеВычетыНДФЛ КАК ИмущественныеВычеты
+ГДЕ
+	ИмущественныеВычеты.Период МЕЖДУ &amp;НачалоПериода И &amp;КонецПериода
+	И ИмущественныеВычеты.ВидДвижения = ЗНАЧЕНИЕ(ВидДвиженияНакопления.Расход)
+
+СГРУППИРОВАТЬ ПО
+	ИмущественныеВычеты.Период,
+	ИмущественныеВычеты.ГоловнаяОрганизация,
+	ИмущественныеВычеты.ФизическоеЛицо,
+	ИмущественныеВычеты.РегистрацияВНалоговомОргане
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	НачисленныйУдержанныйНДФЛ.Период КАК Период,
+	НачисленныйУдержанныйНДФЛ.ГоловнаяОрганизация,
+	НачисленныйУдержанныйНДФЛ.ФизическоеЛицо,
+	НачисленныйУдержанныйНДФЛ.РегистрацияВНалоговомОргане КАК РегистрацияВНалоговомОргане,
+	СУММА(НачисленныйУдержанныйНДФЛ.СуммаПриход) КАК ИсчисленныйНДФЛ,
+	СУММА(НачисленныйУдержанныйНДФЛ.СуммаРасход) КАК УдержанныйНДФЛ
+ПОМЕСТИТЬ ВТНачисленныйУдержанныйНДФЛ
+ИЗ
+	РегистрНакопления.РасчетыНалогоплательщиковСБюджетомПоНДФЛ.Обороты(&amp;НачалоПериода, &amp;КонецПериода, МЕСЯЦ, ) КАК НачисленныйУдержанныйНДФЛ
+
+СГРУППИРОВАТЬ ПО
+	НачисленныйУдержанныйНДФЛ.Период,
+	НачисленныйУдержанныйНДФЛ.ГоловнаяОрганизация,
+	НачисленныйУдержанныйНДФЛ.ФизическоеЛицо,
+	НачисленныйУдержанныйНДФЛ.РегистрацияВНалоговомОргане
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	УплаченныйНДФЛ.Период КАК Период,
+	УплаченныйНДФЛ.Организация.ГоловнаяОрганизация КАК ГоловнаяОрганизация,
+	УплаченныйНДФЛ.ФизическоеЛицо,
+	УплаченныйНДФЛ.РегистрацияВНалоговомОргане КАК РегистрацияВНалоговомОргане,
+	СУММА(ЕСТЬNULL(УплаченныйНДФЛ.СуммаНачальныйОстаток, 0)) КАК ЗадолженностьПоНДФЛ,
+	СУММА(ЕСТЬNULL(УплаченныйНДФЛ.СуммаРасход, 0)) КАК УплаченыйНДФЛ,
+	СУММА(ЕСТЬNULL(УплаченныйНДФЛ.СуммаКонечныйОстаток, 0)) КАК КУплатеНДФЛ
+ПОМЕСТИТЬ ВТУплаченныйНДФЛ
+ИЗ
+	РегистрНакопления.РасчетыНалоговыхАгентовСБюджетомПоНДФЛ.ОстаткиИОбороты(&amp;НачалоПериода, &amp;КонецПериода, МЕСЯЦ, , ) КАК УплаченныйНДФЛ
+
+СГРУППИРОВАТЬ ПО
+	УплаченныйНДФЛ.Период,
+	УплаченныйНДФЛ.Организация.ГоловнаяОрганизация,
+	УплаченныйНДФЛ.ФизическоеЛицо,
+	УплаченныйНДФЛ.РегистрацияВНалоговомОргане
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	СведенияОДоходах.Период КАК Период,
+	СведенияОДоходах.ГоловнаяОрганизация КАК ГоловнаяОрганизация,
+	СведенияОДоходах.ФизическоеЛицо КАК ФизическоеЛицо,
+	СведенияОДоходах.РегистрацияВНалоговомОргане КАК РегистрацияВНалоговомОргане,
+	СведенияОДоходах.Доход КАК Доход,
+	СведенияОДоходах.Вычет КАК Вычет,
+	СведенияОДоходах.ДоходМатпомощь КАК ДоходМатпомощь,
+	СведенияОДоходах.ВычетМатпомощь КАК ВычетМатпомощь,
+	ЕСТЬNULL(ИмущественныеВычеты.ИмущественныйВычет, 0) КАК ИмущественныйВычет,
+	ЕСТЬNULL(СтандартныеВычеты.СтандартныйВычет, 0) КАК СтандартныйВычет,
+	ЕСТЬNULL(НачисленныйУдержанныйНДФЛ.ИсчисленныйНДФЛ, 0) КАК ИсчисленныйНДФЛ,
+	ЕСТЬNULL(НачисленныйУдержанныйНДФЛ.УдержанныйНДФЛ, 0) КАК УдержанныйНДФЛ,
+	ЕСТЬNULL(УплаченныйНДФЛ.ЗадолженностьПоНДФЛ, 0) КАК ЗадолженностьПоНДФЛ,
+	ЕСТЬNULL(УплаченныйНДФЛ.УплаченыйНДФЛ, 0) КАК УплаченыйНДФЛ,
+	ЕСТЬNULL(УплаченныйНДФЛ.КУплатеНДФЛ, 0) КАК КУплатеНДФЛ
+{ВЫБРАТЬ
+	Период,
+	ГоловнаяОрганизация.*,
+	ФизическоеЛицо.*,
+	РегистрацияВНалоговомОргане.*,
+	Доход,
+	Вычет,
+	ДоходМатпомощь,
+	ВычетМатпомощь,
+	ИмущественныйВычет,
+	СтандартныйВычет,
+	ИсчисленныйНДФЛ,
+	УдержанныйНДФЛ,
+	ЗадолженностьПоНДФЛ,
+	УплаченыйНДФЛ,
+	КУплатеНДФЛ}
+ИЗ
+	ВТСведенияОДоходахНДФЛ КАК СведенияОДоходах
+		{ЛЕВОЕ СОЕДИНЕНИЕ ВТИмущественныеВычетыНДФЛ КАК ИмущественныеВычеты
+		ПО СведенияОДоходах.Период = ИмущественныеВычеты.Период
+			И СведенияОДоходах.ГоловнаяОрганизация = ИмущественныеВычеты.ГоловнаяОрганизация
+			И СведенияОДоходах.ФизическоеЛицо = ИмущественныеВычеты.ФизическоеЛицо
+			И СведенияОДоходах.РегистрацияВНалоговомОргане = ИмущественныеВычеты.РегистрацияВНалоговомОргане}
+		{ЛЕВОЕ СОЕДИНЕНИЕ ВТСтандартныеВычеты КАК СтандартныеВычеты
+		ПО СведенияОДоходах.Период = СтандартныеВычеты.Период
+			И СведенияОДоходах.ГоловнаяОрганизация = СтандартныеВычеты.ГоловнаяОрганизация
+			И СведенияОДоходах.ФизическоеЛицо = СтандартныеВычеты.ФизическоеЛицо
+			И СведенияОДоходах.РегистрацияВНалоговомОргане = СтандартныеВычеты.РегистрацияВНалоговомОргане}
+		{ЛЕВОЕ СОЕДИНЕНИЕ ВТНачисленныйУдержанныйНДФЛ КАК НачисленныйУдержанныйНДФЛ
+		ПО СведенияОДоходах.Период = НачисленныйУдержанныйНДФЛ.Период
+			И СведенияОДоходах.ГоловнаяОрганизация = НачисленныйУдержанныйНДФЛ.ГоловнаяОрганизация
+			И СведенияОДоходах.ФизическоеЛицо = НачисленныйУдержанныйНДФЛ.ФизическоеЛицо
+			И СведенияОДоходах.РегистрацияВНалоговомОргане = НачисленныйУдержанныйНДФЛ.РегистрацияВНалоговомОргане}
+		{ЛЕВОЕ СОЕДИНЕНИЕ ВТУплаченныйНДФЛ КАК УплаченныйНДФЛ
+		ПО СведенияОДоходах.Период = УплаченныйНДФЛ.Период
+			И СведенияОДоходах.ГоловнаяОрганизация = УплаченныйНДФЛ.ГоловнаяОрганизация
+			И СведенияОДоходах.ФизическоеЛицо = УплаченныйНДФЛ.ФизическоеЛицо
+			И СведенияОДоходах.РегистрацияВНалоговомОргане = УплаченныйНДФЛ.РегистрацияВНалоговомОргане}
+{ГДЕ
+	СведенияОДоходах.Период,
+	СведенияОДоходах.ГоловнаяОрганизация.*,
+	СведенияОДоходах.ФизическоеЛицо.*,
+	СведенияОДоходах.РегистрацияВНалоговомОргане.*,
+	СведенияОДоходах.Доход,
+	СведенияОДоходах.Вычет,
+	СведенияОДоходах.ДоходМатпомощь,
+	СведенияОДоходах.ВычетМатпомощь,
+	ИмущественныеВычеты.ИмущественныйВычет,
+	СтандартныеВычеты.СтандартныйВычет,
+	НачисленныйУдержанныйНДФЛ.ИсчисленныйНДФЛ,
+	НачисленныйУдержанныйНДФЛ.УдержанныйНДФЛ,
+	УплаченныйНДФЛ.ЗадолженностьПоНДФЛ,
+	УплаченныйНДФЛ.УплаченыйНДФЛ,
+	УплаченныйНДФЛ.КУплатеНДФЛ}</query>
+		<autoFillFields>false</autoFillFields>
+	</dataSet>
+	<totalField>
+		<dataPath>Вычет</dataPath>
+		<expression>Сумма(Вычет)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ВычетМатпомощь</dataPath>
+		<expression>Сумма(ВычетМатпомощь)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>Доход</dataPath>
+		<expression>Сумма(Доход)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ДоходМатпомощь</dataPath>
+		<expression>Сумма(ДоходМатпомощь)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ИмущественныйВычет</dataPath>
+		<expression>Сумма(ИмущественныйВычет)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ИсчисленныйНДФЛ</dataPath>
+		<expression>Сумма(ИсчисленныйНДФЛ)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>СтандартныйВычет</dataPath>
+		<expression>Сумма(СтандартныйВычет)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>УдержанныйНДФЛ</dataPath>
+		<expression>Сумма(УдержанныйНДФЛ)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>УплаченыйНДФЛ</dataPath>
+		<expression>Сумма(УплаченыйНДФЛ)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>КУплатеНДФЛ</dataPath>
+		<expression>Сумма(КУплатеНДФЛ)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ЗадолженностьПоНДФЛ</dataPath>
+		<expression>Сумма(ЗадолженностьПоНДФЛ)</expression>
+	</totalField>
+	<parameter>
+		<name>НачалоПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Начало периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;Период.ДатаНачала</expression>
+		<availableAsField>false</availableAsField>
+	</parameter>
+	<parameter>
+		<name>КонецПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Конец периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;Период.ДатаОкончания</expression>
+		<availableAsField>false</availableAsField>
+	</parameter>
+	<parameter>
+		<name>Период</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>v8:StandardPeriod</v8:Type>
+		</valueType>
+		<value xsi:type="v8:StandardPeriod">
+			<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+			<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+			<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+		</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Анализ начисленного и уплаченного НДФЛ</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ФизическоеЛицо</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Начислено</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>Доход</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Всего</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ДоходМатпомощь</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>в т.ч. матпомощь</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:placement>Auto</dcsset:placement>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вычеты к доходам</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>Вычет</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Всего</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ВычетМатпомощь</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>в т.ч. по матпомощи</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:placement>Auto</dcsset:placement>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Станд. и имущ. вычеты</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>СтандартныйВычет</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Стандартн.</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ИмущественныйВычет</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Имуществ.</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:placement>Auto</dcsset:placement>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ИсчисленныйНДФЛ</dcsset:field>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Исчисл. НДФЛ</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ЗадолженностьПоНДФЛ</dcsset:field>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Задолженн. по НДФЛ</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>УдержанныйНДФЛ</dcsset:field>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Удерж. НДФЛ</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>УплаченыйНДФЛ</dcsset:field>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Уплаченн. НДФЛ</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КУплатеНДФЛ</dcsset:field>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>НДФЛ к уплате</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">ГоловнаяОрганизация</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>99642013-05e4-4790-bc38-a90b7eb1fdee</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">ФизическоеЛицо</dcsset:left>
+					<dcsset:comparisonType>InList</dcsset:comparisonType>
+					<dcsset:right xsi:type="v8:ValueListType">
+						<v8:valueType/>
+						<v8:lastId xsi:type="xs:decimal">-1</v8:lastId>
+					</dcsset:right>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+					<dcsset:userSettingID>a455e211-0bda-4c01-9a5a-25707c07bc74</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сотрудники</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>Период</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardPeriod">
+						<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+						<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+						<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+					</dcscor:value>
+					<dcsset:userSettingID>69783998-c1e5-408a-aba3-4f9450e26c84</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:order>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>ФизическоеЛицо.Наименование</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+			</dcsset:order>
+			<dcsset:conditionalAppearance>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>ФизическоеЛицо</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>Период</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter/>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>МинимальнаяШирина</dcscor:parameter>
+							<dcscor:value xsi:type="xs:decimal">30</dcscor:value>
+						</dcscor:item>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>МаксимальнаяШирина</dcscor:parameter>
+							<dcscor:value xsi:type="xs:decimal">30</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>Вычет</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>ВычетМатпомощь</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>Доход</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>ДоходМатпомощь</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>ИмущественныйВычет</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>ИсчисленныйНДФЛ</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>КУплатеНДФЛ</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>СтандартныйВычет</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>УдержанныйНДФЛ</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>УплаченыйНДФЛ</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>ЗадолженностьПоНДФЛ</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter/>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>МинимальнаяШирина</dcscor:parameter>
+							<dcscor:value xsi:type="xs:decimal">14</dcscor:value>
+						</dcscor:item>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>МаксимальнаяШирина</dcscor:parameter>
+							<dcscor:value xsi:type="xs:decimal">14</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+			</dcsset:conditionalAppearance>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьПараметрыДанных</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>ГоловнаяОрганизация</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>РегистрацияВНалоговомОргане.КодПоОКАТО</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>РегистрацияВНалоговомОргане.КодПоОКТМО</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>РегистрацияВНалоговомОргане.КПП</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ГоловнаяОрганизация</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>РегистрацияВНалоговомОргане.КодПоОКАТО</dcsset:field>
+							<dcsset:lwsTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ОКАТО</v8:content>
+								</v8:item>
+							</dcsset:lwsTitle>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>РегистрацияВНалоговомОргане.КодПоОКТМО</dcsset:field>
+							<dcsset:lwsTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ОКТМО</v8:content>
+								</v8:item>
+							</dcsset:lwsTitle>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>РегистрацияВНалоговомОргане.КПП</dcsset:field>
+							<dcsset:lwsTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>КПП</v8:content>
+								</v8:item>
+							</dcsset:lwsTitle>
+						</dcsset:item>
+						<dcsset:placement>Together</dcsset:placement>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:outputParameters>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Заголовок</dcscor:parameter>
+						<dcscor:value xsi:type="v8:LocalStringType">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Сводная таблица</v8:content>
+							</v8:item>
+						</dcscor:value>
+					</dcscor:item>
+				</dcsset:outputParameters>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>Период</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+				</dcsset:item>
+				<dcsset:userSettingID>18d91390-9656-41c0-9d97-e5a09a6126d0</dcsset:userSettingID>
+				<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Показать сводный результат</v8:content>
+					</v8:item>
+				</dcsset:userSettingPresentation>
+			</dcsset:item>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>ГоловнаяОрганизация</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+				<dcsset:outputParameters>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Заголовок</dcscor:parameter>
+						<dcscor:value xsi:type="v8:LocalStringType">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Подробно по сотрудникам</v8:content>
+							</v8:item>
+						</dcscor:value>
+					</dcscor:item>
+				</dcsset:outputParameters>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>Период</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+					<dcsset:item xsi:type="dcsset:StructureItemGroup">
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+						</dcsset:selection>
+					</dcsset:item>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

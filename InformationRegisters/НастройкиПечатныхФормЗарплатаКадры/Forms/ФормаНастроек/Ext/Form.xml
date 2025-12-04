@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.1">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Настройки печатных форм</v8:content>
+		</v8:item>
+	</Title>
+	<WindowOpeningMode>LockWholeInterface</WindowOpeningMode>
+	<AutoTitle>false</AutoTitle>
+	<Customizable>false</Customizable>
+	<CommandSet>
+		<ExcludedCommand>No</ExcludedCommand>
+		<ExcludedCommand>SaveValues</ExcludedCommand>
+		<ExcludedCommand>Help</ExcludedCommand>
+		<ExcludedCommand>Abort</ExcludedCommand>
+		<ExcludedCommand>Retry</ExcludedCommand>
+		<ExcludedCommand>Yes</ExcludedCommand>
+		<ExcludedCommand>Cancel</ExcludedCommand>
+		<ExcludedCommand>RestoreValues</ExcludedCommand>
+		<ExcludedCommand>Ignore</ExcludedCommand>
+		<ExcludedCommand>OK</ExcludedCommand>
+	</CommandSet>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаЗаписатьИЗакрыть" id="19">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.ЗаписатьИЗакрыть</CommandName>
+				<ExtendedTooltip name="ФормаЗаписатьИЗакрытьРасширеннаяПодсказка" id="20"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<CheckBoxField name="ВыводитьПолныеФИОВСписочныхПечатныхФормах" id="1">
+			<DataPath>Запись.ВыводитьПолныеФИОВСписочныхПечатныхФормах</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ВыводитьПолныеФИОВСписочныхПечатныхФормахКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ВыводитьПолныеФИОВСписочныхПечатныхФормахРасширеннаяПодсказка" id="3"/>
+		</CheckBoxField>
+		<LabelDecoration name="ДекорацияВыводитьПолныеФИОВСписочныхПечатныхФормах" id="10">
+			<Height>3</Height>
+			<TextColor>style:ПоясняющийТекст</TextColor>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>При формировании печатных форм, выводящих списки сотрудников, будут выводиться полные
+фамилия, имя и отчество сотрудников, вместо указанных в заголовках фамилии и инициалов.</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ДекорацияВыводитьПолныеФИОВСписочныхПечатныхФормахКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ДекорацияВыводитьПолныеФИОВСписочныхПечатныхФормахРасширеннаяПодсказка" id="12"/>
+		</LabelDecoration>
+		<CheckBoxField name="УдалятьПрефиксыОрганизацииИИБИзНомеровКадровыхПриказов" id="4">
+			<DataPath>Запись.УдалятьПрефиксыОрганизацииИИБИзНомеровКадровыхПриказов</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="УдалятьПрефиксыОрганизацииИИБИзНомеровКадровыхПриказовКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="УдалятьПрефиксыОрганизацииИИБИзНомеровКадровыхПриказовРасширеннаяПодсказка" id="6"/>
+		</CheckBoxField>
+		<LabelDecoration name="ДекорацияУдалятьПрефиксыОрганизацииИИБИзНомеровКадровыхПриказов" id="13">
+			<Height>6</Height>
+			<TextColor>style:ПоясняющийТекст</TextColor>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>При выводе на печать из номеров документов будут удаляться префиксы организации и
+информационной базы. Применяется для организаций, в которых выбран порядок нумерации
+кадровых приказов, соответствующий порядку нумерации, используемому в типовой конфигурации.
+При ручном изменении номеров кадровых приказов может потребоваться сохранить структуру 
+установленного номера.</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ДекорацияУдалятьПрефиксыОрганизацииИИБИзНомеровКадровыхПриказовКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ДекорацияУдалятьПрефиксыОрганизацииИИБИзНомеровКадровыхПриказовРасширеннаяПодсказка" id="15"/>
+		</LabelDecoration>
+		<CheckBoxField name="ВыводитьПолнуюИерархиюПодразделений" id="7">
+			<DataPath>Запись.ВыводитьПолнуюИерархиюПодразделений</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ВыводитьПолнуюИерархиюПодразделенийКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ВыводитьПолнуюИерархиюПодразделенийРасширеннаяПодсказка" id="9"/>
+		</CheckBoxField>
+		<LabelDecoration name="ДекорацияВыводитьПолнуюИерархиюПодразделений" id="16">
+			<Height>2</Height>
+			<TextColor>style:ПоясняющийТекст</TextColor>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>При формировании печатных форм выводит полную иерархическую подчиненность подразделений.</v8:content>
+				</v8:item>
+			</Title>
+			<VerticalAlign>Top</VerticalAlign>
+			<ContextMenu name="ДекорацияВыводитьПолнуюИерархиюПодразделенийКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ДекорацияВыводитьПолнуюИерархиюПодразделенийРасширеннаяПодсказка" id="18"/>
+		</LabelDecoration>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.НастройкиПечатныхФормЗарплатаКадры</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаписатьИЗакрыть" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать и закрыть</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать и закрыть</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Use>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.АдминистрированиеЗарплатаКадры">true</xr:Value>
+			</Use>
+			<Action>ЗаписатьИЗакрыть</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+	</Commands>
+</Form>

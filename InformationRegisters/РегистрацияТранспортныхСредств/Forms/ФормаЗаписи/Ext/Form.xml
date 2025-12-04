@@ -1,0 +1,696 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.1">
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="ChoiceProcessing">ОбработкаВыбора</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаExtendedTooltip" id="81"/>
+			<ChildItems>
+				<InputField name="Период" id="4">
+					<DataPath>Запись.Period</DataPath>
+					<ContextMenu name="ПериодКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ПериодExtendedTooltip" id="83"/>
+					<Events>
+						<Event name="OnChange">ПериодПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="Организация" id="6">
+					<DataPath>Запись.Организация</DataPath>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="7"/>
+					<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="84"/>
+					<Events>
+						<Event name="OnChange">ОрганизацияПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ОсновноеСредство" id="8">
+					<DataPath>Запись.ОсновноеСредство</DataPath>
+					<ContextMenu name="ОсновноеСредствоКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="ОсновноеСредствоExtendedTooltip" id="85"/>
+					<Events>
+						<Event name="OnChange">ОсновноеСредствоПриИзменении</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="ГруппаСтраницыПараметрыРегистрации" id="51">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметры регистрации (страницы)</v8:content>
+				</v8:item>
+			</Title>
+			<VerticalStretch>true</VerticalStretch>
+			<ExtendedTooltip name="ГруппаСтраницыПараметрыРегистрацииExtendedTooltip" id="86"/>
+			<ChildItems>
+				<Page name="ГруппаСведенияОТС" id="125">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Транспортное средство</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаСведенияОТСРасширеннаяПодсказка" id="126"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаСведенияОТранспортномСредстве" id="10">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сведения о транспортном средстве</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаСведенияОТранспортномСредствеExtendedTooltip" id="88"/>
+							<ChildItems>
+								<InputField name="РегистрационныйЗнак" id="11">
+									<DataPath>Запись.РегистрационныйЗнак</DataPath>
+									<ContextMenu name="РегистрационныйЗнакКонтекстноеМеню" id="12"/>
+									<ExtendedTooltip name="РегистрационныйЗнакExtendedTooltip" id="89"/>
+								</InputField>
+								<InputField name="ИдентификационныйНомер" id="13">
+									<DataPath>Запись.ИдентификационныйНомер</DataPath>
+									<ContextMenu name="ИдентификационныйНомерКонтекстноеМеню" id="14"/>
+									<ExtendedTooltip name="ИдентификационныйНомерExtendedTooltip" id="90"/>
+								</InputField>
+								<InputField name="Марка" id="15">
+									<DataPath>Запись.Марка</DataPath>
+									<ContextMenu name="МаркаКонтекстноеМеню" id="16"/>
+									<ExtendedTooltip name="МаркаExtendedTooltip" id="91"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтраницаНалоговыйОрган" id="139">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Налоговый орган</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Налоговый орган</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаНалоговыйОрганРасширеннаяПодсказка" id="140"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаПостановкаНаУчетВНалоговомОргане" id="17">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Постановка на учет в налоговом органе:</v8:content>
+								</v8:item>
+							</Title>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Group>Vertical</Group>
+							<Representation>NormalSeparation</Representation>
+							<ExtendedTooltip name="ГруппаПостановкаНаУчетВНалоговомОрганеExtendedTooltip" id="92"/>
+							<ChildItems>
+								<RadioButtonField name="ПостановкаНаУчетВНалоговомОрганеПоМестуНахождения" id="18">
+									<DataPath>Запись.ПостановкаНаУчетВНалоговомОргане</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<RadioButtonType>Auto</RadioButtonType>
+									<ColumnsCount>1</ColumnsCount>
+									<ChoiceList>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>По месту нахождения организации</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xr:DesignTimeRef">Enum.ПостановкаНаУчетВНалоговомОргане.EnumValue.ПоМестуНахожденияОрганизации</Value>
+											</xr:Value>
+										</xr:Item>
+									</ChoiceList>
+									<ContextMenu name="ПостановкаНаУчетВНалоговомОрганеПоМестуНахожденияКонтекстноеМеню" id="19"/>
+									<ExtendedTooltip name="ПостановкаНаУчетВНалоговомОрганеПоМестуНахожденияExtendedTooltip" id="93"/>
+									<Events>
+										<Event name="OnChange">ПостановкаНаУчетВНалоговомОрганеПоМестуНахожденияПриИзменении</Event>
+									</Events>
+								</RadioButtonField>
+								<UsualGroup name="ГруппаПостановкаНаУчет" id="22">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Постановка на учет</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПостановкаНаУчетExtendedTooltip" id="94"/>
+									<ChildItems>
+										<RadioButtonField name="ПостановкаНаУчетВНалоговомОрганеВДругом" id="31">
+											<DataPath>Запись.ПостановкаНаУчетВНалоговомОргане</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<RadioButtonType>Auto</RadioButtonType>
+											<ColumnsCount>1</ColumnsCount>
+											<ChoiceList>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>В другом налоговом органе:</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xr:DesignTimeRef">Enum.ПостановкаНаУчетВНалоговомОргане.EnumValue.ВДругомНалоговомОргане</Value>
+													</xr:Value>
+												</xr:Item>
+											</ChoiceList>
+											<ContextMenu name="ПостановкаНаУчетВНалоговомОрганеВДругомКонтекстноеМеню" id="32"/>
+											<ExtendedTooltip name="ПостановкаНаУчетВНалоговомОрганеВДругомExtendedTooltip" id="95"/>
+											<Events>
+												<Event name="OnChange">ПостановкаНаУчетВНалоговомОрганеВДругомПриИзменении</Event>
+											</Events>
+										</RadioButtonField>
+										<Pages name="ГруппаСтраницыНалоговыйОрган" id="56">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Налоговый орган (страницы)</v8:content>
+												</v8:item>
+											</Title>
+											<PagesRepresentation>None</PagesRepresentation>
+											<ExtendedTooltip name="ГруппаСтраницыНалоговыйОрганExtendedTooltip" id="96"/>
+											<ChildItems>
+												<Page name="ГруппаНалоговыйОрган" id="57">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Налоговый орган</v8:content>
+														</v8:item>
+													</Title>
+													<ExtendedTooltip name="ГруппаНалоговыйОрганExtendedTooltip" id="97"/>
+													<ChildItems>
+														<InputField name="НалоговыйОрган" id="20">
+															<DataPath>Запись.НалоговыйОрган</DataPath>
+															<TitleLocation>None</TitleLocation>
+															<AutoMarkIncomplete>true</AutoMarkIncomplete>
+															<ChoiceParameterLinks>
+																<xr:Link>
+																	<xr:Name>Отбор.Владелец</xr:Name>
+																	<xr:DataPath xsi:type="xs:string">ГоловнаяОрганизация</xr:DataPath>
+																	<xr:ValueChange>Clear</xr:ValueChange>
+																</xr:Link>
+															</ChoiceParameterLinks>
+															<ContextMenu name="НалоговыйОрганКонтекстноеМеню" id="21"/>
+															<ExtendedTooltip name="НалоговыйОрганExtendedTooltip" id="98"/>
+															<Events>
+																<Event name="OnChange">НалоговыйОрганПриИзменении</Event>
+															</Events>
+														</InputField>
+														<UsualGroup name="ГруппаКодыТерритории" id="129">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Коды территории</v8:content>
+																</v8:item>
+															</Title>
+															<Group>Horizontal</Group>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ГруппаКодыТерриторииРасширеннаяПодсказка" id="130"/>
+															<ChildItems>
+																<InputField name="КодПоОКТМО" id="133">
+																	<DataPath>Запись.КодПоОКТМО</DataPath>
+																	<HorizontalStretch>false</HorizontalStretch>
+																	<Mask>99999999999</Mask>
+																	<AutoMarkIncomplete>true</AutoMarkIncomplete>
+																	<ContextMenu name="КодПоОКТМОКонтекстноеМеню" id="134"/>
+																	<ExtendedTooltip name="КодПоОКТМОРасширеннаяПодсказка" id="135"/>
+																</InputField>
+																<InputField name="КодПоОКАТО" id="29">
+																	<DataPath>Запись.КодПоОКАТО</DataPath>
+																	<HorizontalStretch>false</HorizontalStretch>
+																	<Mask>99999999999</Mask>
+																	<AutoMarkIncomplete>true</AutoMarkIncomplete>
+																	<ContextMenu name="КодПоОКАТОКонтекстноеМеню" id="30"/>
+																	<ExtendedTooltip name="КодПоОКАТОExtendedTooltip" id="99"/>
+																</InputField>
+															</ChildItems>
+														</UsualGroup>
+													</ChildItems>
+												</Page>
+												<Page name="ГруппаНалоговыйОрганНеДоступен" id="58">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Налоговый орган не доступен</v8:content>
+														</v8:item>
+													</Title>
+													<ExtendedTooltip name="ГруппаНалоговыйОрганНеДоступенExtendedTooltip" id="100"/>
+													<ChildItems>
+														<InputField name="НалоговыйОрганНеДоступен" id="59">
+															<DataPath>Запись.НалоговыйОрган</DataPath>
+															<Enabled>false</Enabled>
+															<TitleLocation>None</TitleLocation>
+															<ContextMenu name="НалоговыйОрганНеДоступенКонтекстноеМеню" id="60"/>
+															<ExtendedTooltip name="НалоговыйОрганНеДоступенExtendedTooltip" id="101"/>
+														</InputField>
+														<UsualGroup name="ГруппаКодыТерриторииНеДоступны" id="131">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Коды территории (недоступные)</v8:content>
+																</v8:item>
+															</Title>
+															<Group>Horizontal</Group>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ГруппаКодыТерриторииНеДоступныРасширеннаяПодсказка" id="132"/>
+															<ChildItems>
+																<InputField name="КодПоОКТМОНеДоступен" id="136">
+																	<DataPath>Запись.КодПоОКТМО</DataPath>
+																	<Enabled>false</Enabled>
+																	<HorizontalStretch>false</HorizontalStretch>
+																	<ContextMenu name="КодПоОКТМОНеДоступенКонтекстноеМеню" id="137"/>
+																	<ExtendedTooltip name="КодПоОКТМОНеДоступенРасширеннаяПодсказка" id="138"/>
+																</InputField>
+																<InputField name="КодПоОКАТОНеДоступен" id="61">
+																	<DataPath>Запись.КодПоОКАТО</DataPath>
+																	<Enabled>false</Enabled>
+																	<HorizontalStretch>false</HorizontalStretch>
+																	<ContextMenu name="КодПоОКАТОНеДоступенКонтекстноеМеню" id="62"/>
+																	<ExtendedTooltip name="КодПоОКАТОНеДоступенExtendedTooltip" id="102"/>
+																</InputField>
+															</ChildItems>
+														</UsualGroup>
+													</ChildItems>
+												</Page>
+											</ChildItems>
+										</Pages>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаНалоговыйУчет" id="127">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Транспортный налог</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаНалоговыйУчетРасширеннаяПодсказка" id="128"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаТранспортныйНалог" id="33">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Транспортный налог</v8:content>
+								</v8:item>
+							</Title>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаТранспортныйНалогExtendedTooltip" id="103"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаЗаголовкиТранспортныйНалог" id="63">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Заголовки (транспортный налог)</v8:content>
+										</v8:item>
+									</Title>
+									<Width>16</Width>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЗаголовкиТранспортныйНалогExtendedTooltip" id="104"/>
+									<ChildItems>
+										<LabelDecoration name="ДекорацияКодВидаТС" id="65">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Код вида ТС:</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияКодВидаТСКонтекстноеМеню" id="66"/>
+											<ExtendedTooltip name="ДекорацияКодВидаТСExtendedTooltip" id="105"/>
+										</LabelDecoration>
+										<LabelField name="ЗаголовокНалоговаяБаза" id="67">
+											<DataPath>ЗаголовокНалоговаяБаза</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<HorizontalStretch>false</HorizontalStretch>
+											<ContextMenu name="ЗаголовокНалоговаяБазаКонтекстноеМеню" id="68"/>
+											<ExtendedTooltip name="ЗаголовокНалоговаяБазаExtendedTooltip" id="106"/>
+										</LabelField>
+										<LabelDecoration name="ДекорацияНалоговаяСтавка" id="69">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Налоговая ставка:</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияНалоговаяСтавкаКонтекстноеМеню" id="70"/>
+											<ExtendedTooltip name="ДекорацияНалоговаяСтавкаExtendedTooltip" id="107"/>
+										</LabelDecoration>
+										<LabelDecoration name="ДекорацияНалоговаяЛьгота" id="71">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Налоговая льгота:</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияНалоговаяЛьготаКонтекстноеМеню" id="72"/>
+											<ExtendedTooltip name="ДекорацияНалоговаяЛьготаExtendedTooltip" id="108"/>
+										</LabelDecoration>
+										<LabelDecoration name="ДекорацияЭкологическийКласс" id="79">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Экологический класс:</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияЭкологическийКлассКонтекстноеМеню" id="80"/>
+											<ExtendedTooltip name="ДекорацияЭкологическийКлассExtendedTooltip" id="109"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаПоляТранспортныйНалог" id="64">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Поля (транспортный налог)</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПоляТранспортныйНалогExtendedTooltip" id="110"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаВидТС" id="34">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Вид ТС</v8:content>
+												</v8:item>
+											</Title>
+											<Group>Horizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаВидТСExtendedTooltip" id="111"/>
+											<ChildItems>
+												<InputField name="КодВидаТранспортногоСредства" id="35">
+													<DataPath>Запись.КодВидаТранспортногоСредства</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<ChoiceButton>true</ChoiceButton>
+													<ChooseType>false</ChooseType>
+													<DropListWidth>100</DropListWidth>
+													<ContextMenu name="КодВидаТранспортногоСредстваКонтекстноеМеню" id="36"/>
+													<ExtendedTooltip name="КодВидаТранспортногоСредстваExtendedTooltip" id="112"/>
+													<Events>
+														<Event name="OnChange">КодВидаТранспортногоСредстваПриИзменении</Event>
+														<Event name="StartChoice">КодВидаТранспортногоСредстваНачалоВыбора</Event>
+													</Events>
+												</InputField>
+												<LabelField name="НаименованиеВидаТС" id="75">
+													<DataPath>НаименованиеВидаТС</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+													<ContextMenu name="НаименованиеВидаТСКонтекстноеМеню" id="76"/>
+													<ExtendedTooltip name="НаименованиеВидаТСExtendedTooltip" id="113"/>
+												</LabelField>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаНалоговаяБаза" id="37">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Налоговая база</v8:content>
+												</v8:item>
+											</Title>
+											<Group>Horizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаНалоговаяБазаExtendedTooltip" id="114"/>
+											<ChildItems>
+												<InputField name="НалоговаяБаза" id="38">
+													<DataPath>Запись.НалоговаяБаза</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<ChoiceButton>false</ChoiceButton>
+													<ContextMenu name="НалоговаяБазаКонтекстноеМеню" id="39"/>
+													<ExtendedTooltip name="НалоговаяБазаExtendedTooltip" id="115"/>
+												</InputField>
+												<InputField name="ЕдиницаИзмеренияНалоговойБазы" id="40">
+													<DataPath>Запись.ЕдиницаИзмеренияНалоговойБазы</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<ListChoiceMode>true</ListChoiceMode>
+													<ContextMenu name="ЕдиницаИзмеренияНалоговойБазыКонтекстноеМеню" id="41"/>
+													<ExtendedTooltip name="ЕдиницаИзмеренияНалоговойБазыExtendedTooltip" id="116"/>
+													<Events>
+														<Event name="OnChange">ЕдиницаИзмеренияНалоговойБазыПриИзменении</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаНалоговаяСтавка" id="42">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Налоговая ставка</v8:content>
+												</v8:item>
+											</Title>
+											<Group>Horizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаНалоговаяСтавкаExtendedTooltip" id="117"/>
+											<ChildItems>
+												<InputField name="НалоговаяСтавка" id="43">
+													<DataPath>Запись.НалоговаяСтавка</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<ChoiceButton>false</ChoiceButton>
+													<ContextMenu name="НалоговаяСтавкаКонтекстноеМеню" id="44"/>
+													<ExtendedTooltip name="НалоговаяСтавкаExtendedTooltip" id="118"/>
+												</InputField>
+												<LabelField name="ЕдиницаИзмеренияНалоговойСтавки" id="73">
+													<DataPath>ЕдиницаИзмеренияНалоговойСтавки</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<ContextMenu name="ЕдиницаИзмеренияНалоговойСтавкиКонтекстноеМеню" id="74"/>
+													<ExtendedTooltip name="ЕдиницаИзмеренияНалоговойСтавкиExtendedTooltip" id="119"/>
+												</LabelField>
+											</ChildItems>
+										</UsualGroup>
+										<LabelField name="ТекстНалоговойЛьготы" id="47">
+											<DataPath>ТекстНалоговойЛьготы</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<Hiperlink>true</Hiperlink>
+											<ContextMenu name="ТекстНалоговойЛьготыКонтекстноеМеню" id="48"/>
+											<ExtendedTooltip name="ТекстНалоговойЛьготыExtendedTooltip" id="120"/>
+											<Events>
+												<Event name="Click">ТекстНалоговойЛьготыНажатие</Event>
+											</Events>
+										</LabelField>
+										<InputField name="ЭкологическийКласс" id="77">
+											<DataPath>Запись.ЭкологическийКласс</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<Width>5</Width>
+											<ChoiceButton>true</ChoiceButton>
+											<ContextMenu name="ЭкологическийКлассКонтекстноеМеню" id="78"/>
+											<ExtendedTooltip name="ЭкологическийКлассExtendedTooltip" id="121"/>
+											<Events>
+												<Event name="StartChoice">ЭкологическийКлассНачалоВыбора</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<InputField name="Комментарий" id="49">
+			<DataPath>Запись.Комментарий</DataPath>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="50"/>
+			<ExtendedTooltip name="КомментарийExtendedTooltip" id="124"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.РегистрацияТранспортныхСредств</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ТекстНалоговойЛьготы" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Налоговая льгота</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИнициализацияВыполнена" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Инициализация выполнена</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидЗаписиОРегистрации" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид записи о регистрации</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ЗаголовокНалоговаяБаза" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заголовок налоговая база</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПостановкаНаУчетВНалоговомОргане" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Постановка на учет в налоговом органе</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ЕдиницаИзмеренияНалоговойСтавки" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Единица измерения налоговой ставки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="НаименованиеВидаТС" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наименование вида ТС</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КодыВидовТС" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Коды видов ТС</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="СписокВыбораКодовТС" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список выбора кодов ТС</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Save>
+				<Field>СписокВыбораКодовТС</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ВидыНалоговыхЛьготПоТранспортномуНалогу" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Виды налоговых льгот по транспортному налогу</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="СтарыйГод" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Старый год</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>4</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ГоловнаяОрганизация" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Головная организация</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+</Form>

@@ -1,0 +1,536 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.1">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<CommandBarLocation>Bottom</CommandBarLocation>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<HorizontalAlign>Right</HorizontalAlign>
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="ГруппаСтраницы" id="61">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>None</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаСтраницыРасширеннаяПодсказка" id="62"/>
+			<ChildItems>
+				<Page name="СтраницаРазрешения" id="63">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница разрешения</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="СтраницаРазрешенияРасширеннаяПодсказка" id="64"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаШапка" id="161">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа шапка</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа шапка</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="162"/>
+							<ChildItems>
+								<PictureDecoration name="Предупреждение" id="69">
+									<Width>5</Width>
+									<Height>2</Height>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Предупреждение</v8:content>
+										</v8:item>
+									</Title>
+									<Picture>
+										<xr:Ref>CommonPicture.Предупреждение32</xr:Ref>
+										<xr:LoadTransparent>false</xr:LoadTransparent>
+									</Picture>
+									<ContextMenu name="ПредупреждениеКонтекстноеМеню" id="70"/>
+									<ExtendedTooltip name="ПредупреждениеExtendedTooltip" id="71"/>
+								</PictureDecoration>
+								<LabelDecoration name="ШапкаТекст" id="74">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>В кластере серверов 1С:Предприятия для данной информационной базы настроены профили безопасности,
+ограничивающие доступ к внешним ресурсам.
+
+Для продолжения работы требуется внести изменения в состав разрешений в профиле безопасности:
+</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ШапкаТекстКонтекстноеМеню" id="75"/>
+									<ExtendedTooltip name="ШапкаТекстРасширеннаяПодсказка" id="76"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаШапкаРежимПроверки" id="239">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа шапка режим проверки</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа шапка режим проверки</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаШапкаРежимПроверкиРасширеннаяПодсказка" id="240"/>
+							<ChildItems>
+								<PictureDecoration name="ПредупреждениеРежимПроверки" id="241">
+									<Width>5</Width>
+									<Height>2</Height>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Предупреждение</v8:content>
+										</v8:item>
+									</Title>
+									<Picture>
+										<xr:Ref>CommonPicture.Предупреждение32</xr:Ref>
+										<xr:LoadTransparent>false</xr:LoadTransparent>
+									</Picture>
+									<ContextMenu name="ПредупреждениеРежимПроверкиКонтекстноеМеню" id="242"/>
+									<ExtendedTooltip name="ПредупреждениеРежимПроверкиРасширеннаяПодсказка" id="243"/>
+								</PictureDecoration>
+								<LabelDecoration name="ШапкаРежимПроверкиТекст" id="244">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>В кластере серверов 1С:Предприятия для данной информационной базы настроены профили безопасности,
+ограничивающие доступ к внешним ресурсам.
+
+Ранее были предоставлены разрешения в профилях безопасности в кластере серверов, которые более не требуются.
+Нужно удалить следующие разрешения из профилей безопасности в кластере серверов:
+</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ШапкаРежимПроверкиТекстКонтекстноеМеню" id="245"/>
+									<ExtendedTooltip name="ШапкаРежимПроверкиТекстРасширеннаяПодсказка" id="246"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<SpreadSheetDocumentField name="ПредставлениеРазрешений" id="119">
+							<DataPath>ПредставлениеРазрешений</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<Width>85</Width>
+							<Height>18</Height>
+							<ContextMenu name="ПредставлениеРазрешенийКонтекстноеМеню" id="120"/>
+							<ExtendedTooltip name="ПредставлениеРазрешенийРасширеннаяПодсказка" id="121"/>
+						</SpreadSheetDocumentField>
+						<UsualGroup name="КоманднаяПанель" id="108">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Командная панель</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Командная панель</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="КоманднаяПанельРасширеннаяПодсказка" id="109"/>
+							<ChildItems>
+								<CommandBar name="КоманднаяПанельСлева" id="110">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Командная панель слева</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Командная панель слева</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ExtendedTooltip name="КоманднаяПанельСлеваРасширеннаяПодсказка" id="111"/>
+									<ChildItems>
+										<Button name="ФормаНазад" id="112">
+											<Type>CommandBarButton</Type>
+											<OnlyInAllActions>true</OnlyInAllActions>
+											<CommandName>Form.Command.Назад</CommandName>
+											<ExtendedTooltip name="ФормаНазадРасширеннаяПодсказка" id="113"/>
+										</Button>
+									</ChildItems>
+								</CommandBar>
+								<LabelDecoration name="ДекорацияКоманднаяПанель" id="114">
+									<HorizontalStretch>true</HorizontalStretch>
+									<ContextMenu name="ДекорацияКоманднаяПанельКонтекстноеМеню" id="115"/>
+									<ExtendedTooltip name="ДекорацияКоманднаяПанельРасширеннаяПодсказка" id="116"/>
+								</LabelDecoration>
+								<CommandBar name="КоманднаяПанельСправа" id="117">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Командная панель справа</v8:content>
+										</v8:item>
+									</Title>
+									<HorizontalLocation>Right</HorizontalLocation>
+									<ExtendedTooltip name="КоманднаяПанельСправаРасширеннаяПодсказка" id="118"/>
+									<ChildItems>
+										<Button name="ФормаРазрешить" id="30">
+											<Type>CommandBarButton</Type>
+											<DefaultButton>true</DefaultButton>
+											<OnlyInAllActions>true</OnlyInAllActions>
+											<CommandName>Form.Command.Далее</CommandName>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Отправить запрос в менеджер сервиса</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="ФормаРазрешитьРасширеннаяПодсказка" id="40"/>
+										</Button>
+										<Button name="ФормаОтмена" id="29">
+											<Type>CommandBarButton</Type>
+											<OnlyInAllActions>true</OnlyInAllActions>
+											<CommandName>Form.StandardCommand.Cancel</CommandName>
+											<ExtendedTooltip name="ФормаОтменаExtendedTooltip" id="41"/>
+										</Button>
+										<Button name="Справка" id="23">
+											<Type>CommandBarButton</Type>
+											<SkipOnInput>false</SkipOnInput>
+											<OnlyInAllActions>true</OnlyInAllActions>
+											<CommandName>Form.StandardCommand.Help</CommandName>
+											<ExtendedTooltip name="СправкаExtendedTooltip" id="42"/>
+										</Button>
+									</ChildItems>
+								</CommandBar>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаОжиданиеОтвета" id="65">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница ожидание ответа</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница ожидание ответа</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Shortcut>Ctrl+S</Shortcut>
+					<ExtendedTooltip name="СтраницаОжиданиеОтветаРасширеннаяПодсказка" id="66"/>
+					<ChildItems>
+						<UsualGroup name="Группа1" id="252">
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="253"/>
+							<ChildItems>
+								<PictureDecoration name="ДекорацияОжиданиеОтветаДлительнаяОперация" id="247">
+									<Width>7</Width>
+									<Height>3</Height>
+									<VerticalStretch>false</VerticalStretch>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Декорация ожидание ответа длительная операция</v8:content>
+										</v8:item>
+									</Title>
+									<Picture>
+										<xr:Ref>CommonPicture.ДлительнаяОперация48</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ContextMenu name="ДекорацияОжиданиеОтветаДлительнаяОперацияКонтекстноеМеню" id="248"/>
+									<ExtendedTooltip name="ДекорацияОжиданиеОтветаДлительнаяОперацияРасширеннаяПодсказка" id="249"/>
+								</PictureDecoration>
+								<UsualGroup name="ГруппаОжиданиеОтветаПраваяКолонка" id="237">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа ожидание ответа правая колонка</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа ожидание ответа правая колонка</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаОжиданиеОтветаПраваяКолонкаРасширеннаяПодсказка" id="238"/>
+									<ChildItems>
+										<LabelDecoration name="ДекорацияОжиданиеОтветаНадпись" id="231">
+											<HorizontalStretch>true</HorizontalStretch>
+											<VerticalStretch>false</VerticalStretch>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Запрос на использование внешних ресурсов отправлен в менеджер сервиса.
+Для продолжения - одобрите данный запрос в менеджере сервиса.
+После одобрения запроса в менеджере сервиса выполняемая операция будет продолжена.</v8:content>
+												</v8:item>
+											</Title>
+											<VerticalAlign>Center</VerticalAlign>
+											<ContextMenu name="ДекорацияОжиданиеОтветаНадписьКонтекстноеМеню" id="232"/>
+											<ExtendedTooltip name="ДекорацияОжиданиеОтветаНадписьРасширеннаяПодсказка" id="233"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="ИдентификаторЗапроса" id="234">
+							<DataPath>ИдентификаторЗапроса</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="ИдентификаторЗапросаКонтекстноеМеню" id="235"/>
+							<ExtendedTooltip name="ИдентификаторЗапросаРасширеннаяПодсказка" id="236"/>
+						</InputField>
+						<Button name="ОтменитьОжидениеОтвета" id="250">
+							<Type>Hyperlink</Type>
+							<CommandName>Form.StandardCommand.Close</CommandName>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отменить запрос разрешений на использование внешних ресурсов</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="ОтменитьОжидениеОтветаРасширеннаяПодсказка" id="251"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаОшибка" id="254">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница ошибка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница ошибка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ExtendedTooltip name="СтраницаОшибкаРасширеннаяПодсказка" id="255"/>
+					<ChildItems>
+						<PictureDecoration name="ДекорацияОшибка" id="256">
+							<Width>5</Width>
+							<Height>2</Height>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Декорация ошибка</v8:content>
+								</v8:item>
+							</Title>
+							<Picture>
+								<xr:Ref>CommonPicture.Ошибка32</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<ContextMenu name="ДекорацияОшибкаКонтекстноеМеню" id="257"/>
+							<ExtendedTooltip name="ДекорацияОшибкаРасширеннаяПодсказка" id="258"/>
+						</PictureDecoration>
+						<UsualGroup name="ГруппаОписаниеОшибки" id="259">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа описание ошибки</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа описание ошибки</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаОписаниеОшибкиРасширеннаяПодсказка" id="260"/>
+							<ChildItems>
+								<LabelDecoration name="Ошибка" id="261">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Не удалось настроить разрешения для приложения:</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ОшибкаКонтекстноеМеню" id="262"/>
+									<ExtendedTooltip name="ОшибкаРасширеннаяПодсказка" id="263"/>
+								</LabelDecoration>
+								<InputField name="ТекстОшибки" id="264">
+									<DataPath>ТекстОшибки</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<TitleLocation>None</TitleLocation>
+									<Height>3</Height>
+									<VerticalStretch>true</VerticalStretch>
+									<MultiLine>true</MultiLine>
+									<ContextMenu name="ТекстОшибкиКонтекстноеМеню" id="265"/>
+									<ExtendedTooltip name="ТекстОшибкиРасширеннаяПодсказка" id="266"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="ТекстОшибки" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текст ошибки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПредставлениеРазрешений" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Представление разрешений</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type xmlns:mxl="http://v8.1c.ru/8.2/data/spreadsheet">mxl:SpreadsheetDocument</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Объект" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Объект</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.НастройкаРазрешенийНаИспользованиеВнешнихРесурсовВМоделиСервиса</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ТребуетсяВнесениеИзмененийВПрофиляхБезопасности" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Требуется внесение изменений в профилях безопасности</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИдентификаторЗадания" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Идентификатор задания</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="АдресХранилищаНаСервере" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес хранилища на сервере</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИдентификаторЗапроса" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Идентификатор запроса</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Далее" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Применить изменения</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разрешить или запретить доступ к внешним ресурсам</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Далее</Action>
+		</Command>
+		<Command name="Назад" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>&lt; Назад</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Назад</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Назад</Action>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="Идентификаторы">
+			<Type/>
+		</Parameter>
+		<Parameter name="РежимПроверки">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>

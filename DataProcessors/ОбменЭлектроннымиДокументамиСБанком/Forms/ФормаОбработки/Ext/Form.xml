@@ -1,0 +1,1837 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.1">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Обмен электронными документами с банком</v8:content>
+		</v8:item>
+	</Title>
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<AutoTitle>false</AutoTitle>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnLoadDataFromSettingsAtServer">ПриЗагрузкеДанныхИзНастроекНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="СоглашениеЭД" id="3">
+			<DataPath>Объект.СоглашениеЭД</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройка ЭДО</v8:content>
+				</v8:item>
+			</Title>
+			<HorizontalStretch>false</HorizontalStretch>
+			<ChoiceParameters>
+				<app:item name="Отбор.СпособОбменаЭД">
+					<app:value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation/>
+						<Value xsi:type="xr:DesignTimeRef">Enum.СпособыОбменаЭД.EnumValue.ЧерезВебРесурсБанка</Value>
+					</app:value>
+				</app:item>
+				<app:item name="Отбор.СтатусСоглашения">
+					<app:value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation/>
+						<Value xsi:type="xr:DesignTimeRef">Enum.СтатусыСоглашенийЭД.EnumValue.Действует</Value>
+					</app:value>
+				</app:item>
+			</ChoiceParameters>
+			<ContextMenu name="СоглашениеЭДКонтекстноеМеню" id="4"/>
+			<ExtendedTooltip name="СоглашениеЭДExtendedTooltip" id="213"/>
+			<Events>
+				<Event name="OnChange">СоглашениеЭДПриИзменении</Event>
+			</Events>
+		</InputField>
+		<LabelField name="Организация" id="5">
+			<DataPath>Объект.Организация</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<ContextMenu name="ОрганизацияКонтекстноеМеню" id="6"/>
+			<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="214"/>
+		</LabelField>
+		<LabelField name="Банк" id="7">
+			<DataPath>Объект.Банк</DataPath>
+			<ContextMenu name="БанкКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="БанкExtendedTooltip" id="215"/>
+		</LabelField>
+		<UsualGroup name="ГруппаСинхронизации" id="311">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа синхронизации</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа синхронизации</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаСинхронизацииExtendedTooltip" id="312"/>
+			<ChildItems>
+				<Button name="ВыполнитьОбменСБанком" id="313">
+					<Type>UsualButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<CommandName>DataProcessor.ОбменЭлектроннымиДокументамиСБанком.Command.ВыполнитьОбменСБанком</CommandName>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выполнить синхронизацию с банком</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ВыполнитьОбменСБанкомExtendedTooltip" id="314"/>
+				</Button>
+				<LabelDecoration name="ДекорацияСинхронизации" id="315">
+					<Visible>false</Visible>
+					<TextColor>style:ПоясняющийТекст</TextColor>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Последний обмен  по указанной настройке был выполнен:</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДекорацияСинхронизацииКонтекстноеМеню" id="316"/>
+					<ExtendedTooltip name="ДекорацияСинхронизацииExtendedTooltip" id="317"/>
+				</LabelDecoration>
+				<LabelDecoration name="ДекорацияПредставлениеПериода" id="318">
+					<Visible>false</Visible>
+					<TextColor>style:ПоясняющийТекст</TextColor>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сейчас</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДекорацияПредставлениеПериодаКонтекстноеМеню" id="319"/>
+					<ExtendedTooltip name="ДекорацияПредставлениеПериодаExtendedTooltip" id="320"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="СтраницыВидыБанковскихСистем" id="81">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы виды банковских систем</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы виды банковских систем</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="СтраницыВидыБанковскихСистемExtendedTooltip" id="216"/>
+			<ChildItems>
+				<Page name="СтраницаТиповой" id="82">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница типовой</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница типовой</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаТиповойExtendedTooltip" id="217"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаПараметровЗапроса" id="62">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Параметры запроса выписки</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа параметров запроса</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>StrongSeparation</Representation>
+							<ExtendedTooltip name="ГруппаПараметровЗапросаExtendedTooltip" id="218"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаЗапрос" id="64">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа запрос</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа запрос</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЗапросExtendedTooltip" id="219"/>
+									<ChildItems>
+										<InputField name="Период" id="58">
+											<DataPath>Период</DataPath>
+											<HorizontalStretch>false</HorizontalStretch>
+											<AutoMarkIncomplete>true</AutoMarkIncomplete>
+											<ContextMenu name="ПериодКонтекстноеМеню" id="59"/>
+											<ExtendedTooltip name="ПериодExtendedTooltip" id="220"/>
+											<Events>
+												<Event name="OnChange">ПериодПриИзменении</Event>
+											</Events>
+										</InputField>
+										<Button name="ЗапроситьВыписку" id="63">
+											<Type>UsualButton</Type>
+											<Representation>PictureAndText</Representation>
+											<CommandName>Form.Command.ЗапроситьВыписку</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.ЭлектронноеПисьмоВходящее</xr:Ref>
+												<xr:LoadTransparent>false</xr:LoadTransparent>
+											</Picture>
+											<ExtendedTooltip name="ЗапроситьВыпискуExtendedTooltip" id="221"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="БанковскиеВыписки" id="44">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Банковские выписки</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Банковские выписки</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="БанковскиеВыпискиExtendedTooltip" id="222"/>
+							<ChildItems>
+								<Table name="Выписки" id="45">
+									<SelectionMode>SingleRow</SelectionMode>
+									<UseAlternationRowColor>true</UseAlternationRowColor>
+									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<EnableStartDrag>true</EnableStartDrag>
+									<EnableDrag>true</EnableDrag>
+									<DataPath>ВыпискиБанка</DataPath>
+									<RowPictureDataPath>ВыпискиБанка.DefaultPicture</RowPictureDataPath>
+									<CommandSet>
+										<ExcludedCommand>Copy</ExcludedCommand>
+										<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+										<ExcludedCommand>Change</ExcludedCommand>
+									</CommandSet>
+									<SearchStringLocation>None</SearchStringLocation>
+									<ViewStatusLocation>None</ViewStatusLocation>
+									<SearchControlLocation>None</SearchControlLocation>
+									<AutoRefresh>false</AutoRefresh>
+									<AutoRefreshPeriod>60</AutoRefreshPeriod>
+									<Period>
+										<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+										<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+										<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+									</Period>
+									<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+									<RestoreCurrentRow>false</RestoreCurrentRow>
+									<TopLevelParent xsi:nil="true"/>
+									<ShowRoot>true</ShowRoot>
+									<AllowRootChoice>false</AllowRootChoice>
+									<UpdateOnDataChange>Auto</UpdateOnDataChange>
+									<ContextMenu name="ВыпискиКонтекстноеМеню" id="46"/>
+									<AutoCommandBar name="ВыпискиКоманднаяПанель" id="47">
+										<Autofill>false</Autofill>
+										<ChildItems>
+											<Button name="ВыпискиОбработкаОбменЭлектроннымиДокументамиСБанкомПрочитать" id="78">
+												<Type>CommandBarButton</Type>
+												<CommandName>DataProcessor.ОбменЭлектроннымиДокументамиСБанком.Command.Разобрать</CommandName>
+												<DataPath>Items.Выписки.CurrentData.ВыпискаБанка</DataPath>
+												<ExtendedTooltip name="ВыпискиОбработкаОбменЭлектроннымиДокументамиСБанкомПрочитатьExtendedTooltip" id="223"/>
+											</Button>
+											<Button name="ВыпискиНайти" id="65">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Item.Выписки.StandardCommand.Find</CommandName>
+												<ExtendedTooltip name="ВыпискиНайтиExtendedTooltip" id="224"/>
+											</Button>
+											<Button name="ВыпискиОтменитьПоиск" id="66">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Item.Выписки.StandardCommand.CancelSearch</CommandName>
+												<ExtendedTooltip name="ВыпискиОтменитьПоискExtendedTooltip" id="225"/>
+											</Button>
+											<ButtonGroup name="ГруппаКомандФормы" id="79">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа команд формы</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Группа команд формы</v8:content>
+													</v8:item>
+												</ToolTip>
+												<CommandSource>Form</CommandSource>
+												<ExtendedTooltip name="ГруппаКомандФормыExtendedTooltip" id="226"/>
+											</ButtonGroup>
+											<Button name="Справка" id="80">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.StandardCommand.Help</CommandName>
+												<ExtendedTooltip name="СправкаExtendedTooltip" id="227"/>
+											</Button>
+										</ChildItems>
+									</AutoCommandBar>
+									<ExtendedTooltip name="ВыпискиExtendedTooltip" id="228"/>
+									<SearchStringAddition name="ВыпискиСтрокаПоиска" id="321">
+										<AdditionSource>
+											<Item>Выписки</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ВыпискиСтрокаПоискаКонтекстноеМеню" id="322"/>
+										<ExtendedTooltip name="ВыпискиСтрокаПоискаРасширеннаяПодсказка" id="323"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="ВыпискиСостояниеПросмотра" id="324">
+										<AdditionSource>
+											<Item>Выписки</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ВыпискиСостояниеПросмотраКонтекстноеМеню" id="325"/>
+										<ExtendedTooltip name="ВыпискиСостояниеПросмотраРасширеннаяПодсказка" id="326"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="ВыпискиУправлениеПоиском" id="327">
+										<AdditionSource>
+											<Item>Выписки</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="ВыпискиУправлениеПоискомКонтекстноеМеню" id="328"/>
+										<ExtendedTooltip name="ВыпискиУправлениеПоискомРасширеннаяПодсказка" id="329"/>
+									</SearchControlAddition>
+									<Events>
+										<Event name="ChoiceProcessing">ВыпискиОбработкаВыбора</Event>
+									</Events>
+									<ChildItems>
+										<LabelField name="ВыпискиДатаОтправки" id="71">
+											<DataPath>ВыпискиБанка.ДатаОтправки</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Дата отправки запроса</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ВыпискиДатаОтправкиКонтекстноеМеню" id="72"/>
+											<ExtendedTooltip name="ВыпискиДатаОтправкиExtendedTooltip" id="229"/>
+										</LabelField>
+										<LabelField name="ВыпискиВыпискаБанка" id="69">
+											<DataPath>ВыпискиБанка.ВыпискаБанка</DataPath>
+											<ContextMenu name="ВыпискиВыпискаБанкаКонтекстноеМеню" id="70"/>
+											<ExtendedTooltip name="ВыпискиВыпискаБанкаExtendedTooltip" id="230"/>
+										</LabelField>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаСбербанк" id="83">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница Сбербанк</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница сбербанк</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаСбербанкExtendedTooltip" id="231"/>
+					<ChildItems>
+						<Pages name="СтраницыОтправкаПолучение" id="154">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страницы отправка получение</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страницы отправка получение</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="СтраницыОтправкаПолучениеExtendedTooltip" id="232"/>
+							<ChildItems>
+								<Page name="СбербанкОтправка" id="155">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отправка</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сбербанк отправка</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="СбербанкОтправкаExtendedTooltip" id="233"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаПлатежныеПорученияКОтправке" id="103">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Платежные поручения к отправке</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа платежные поручения к отправке</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<Representation>StrongSeparation</Representation>
+											<ExtendedTooltip name="ГруппаПлатежныеПорученияКОтправкеExtendedTooltip" id="234"/>
+											<ChildItems>
+												<Table name="ПлатежныеПорученияКОтправке" id="104">
+													<Representation>List</Representation>
+													<ChangeRowSet>false</ChangeRowSet>
+													<ChangeRowOrder>false</ChangeRowOrder>
+													<AutoInsertNewRow>true</AutoInsertNewRow>
+													<EnableStartDrag>true</EnableStartDrag>
+													<EnableDrag>true</EnableDrag>
+													<DataPath>ПлатежныеПорученияКОтправке</DataPath>
+													<CommandSet>
+														<ExcludedCommand>Copy</ExcludedCommand>
+														<ExcludedCommand>MoveUp</ExcludedCommand>
+														<ExcludedCommand>Delete</ExcludedCommand>
+														<ExcludedCommand>EndEdit</ExcludedCommand>
+														<ExcludedCommand>Add</ExcludedCommand>
+														<ExcludedCommand>Change</ExcludedCommand>
+														<ExcludedCommand>MoveDown</ExcludedCommand>
+													</CommandSet>
+													<SearchStringLocation>None</SearchStringLocation>
+													<ViewStatusLocation>None</ViewStatusLocation>
+													<SearchControlLocation>None</SearchControlLocation>
+													<RowFilter xsi:nil="true"/>
+													<ContextMenu name="ПлатежныеПорученияКОтправкеКонтекстноеМеню" id="105"/>
+													<AutoCommandBar name="ПлатежныеПорученияКОтправкеКоманднаяПанель" id="106">
+														<ChildItems>
+															<ButtonGroup name="ГруппаКомандФлажков" id="123">
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Группа команд флажков</v8:content>
+																	</v8:item>
+																</Title>
+																<ToolTip>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Группа команд флажков</v8:content>
+																	</v8:item>
+																</ToolTip>
+																<ExtendedTooltip name="ГруппаКомандФлажковExtendedTooltip" id="235"/>
+																<ChildItems>
+																	<Button name="ПлатежныеПорученияКОтправкеОтправитьОтмеченные" id="126">
+																		<Type>CommandBarButton</Type>
+																		<CommandName>Form.Command.ОтправитьОтмеченные</CommandName>
+																		<ExtendedTooltip name="ПлатежныеПорученияКОтправкеОтправитьОтмеченныеExtendedTooltip" id="236"/>
+																	</Button>
+																	<Button name="ОтметитьВыделенные" id="124">
+																		<Type>CommandBarButton</Type>
+																		<Representation>PictureAndText</Representation>
+																		<CommandName>Form.Command.ОтметитьВыделенные</CommandName>
+																		<ExtendedTooltip name="ОтметитьВыделенныеExtendedTooltip" id="237"/>
+																	</Button>
+																	<Button name="СнятьОтметкуСоВсехСтрок" id="125">
+																		<Type>CommandBarButton</Type>
+																		<CommandName>Form.Command.СнятьОтметкуСоВсехСтрок</CommandName>
+																		<ExtendedTooltip name="СнятьОтметкуСоВсехСтрокExtendedTooltip" id="238"/>
+																	</Button>
+																</ChildItems>
+															</ButtonGroup>
+															<Button name="ПлатежныеПорученияКОтправкеОбновить" id="129">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Command.Обновить</CommandName>
+																<ExtendedTooltip name="ПлатежныеПорученияКОтправкеОбновитьExtendedTooltip" id="239"/>
+															</Button>
+															<Button name="ПлатежныеПорученияКОтправкеКнопка1" id="127">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Item.ПлатежныеПорученияКОтправке.StandardCommand.Find</CommandName>
+																<ExtendedTooltip name="ПлатежныеПорученияКОтправкеКнопка1ExtendedTooltip" id="240"/>
+															</Button>
+															<Button name="ПлатежныеПорученияКОтправкеКнопка2" id="128">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Item.ПлатежныеПорученияКОтправке.StandardCommand.CancelSearch</CommandName>
+																<ExtendedTooltip name="ПлатежныеПорученияКОтправкеКнопка2ExtendedTooltip" id="241"/>
+															</Button>
+															<Button name="ПлатежныеПорученияКОтправкеТестСвязи" id="186">
+																<Type>CommandBarButton</Type>
+																<Representation>PictureAndText</Representation>
+																<CommandName>Form.Command.ТестСвязи</CommandName>
+																<Picture>
+																	<xr:Ref>CommonPicture.Информация</xr:Ref>
+																	<xr:LoadTransparent>false</xr:LoadTransparent>
+																</Picture>
+																<ExtendedTooltip name="ПлатежныеПорученияКОтправкеТестСвязиExtendedTooltip" id="242"/>
+															</Button>
+														</ChildItems>
+													</AutoCommandBar>
+													<ExtendedTooltip name="ПлатежныеПорученияКОтправкеExtendedTooltip" id="243"/>
+													<SearchStringAddition name="ПлатежныеПорученияКОтправкеСтрокаПоиска" id="330">
+														<AdditionSource>
+															<Item>ПлатежныеПорученияКОтправке</Item>
+															<Type>SearchStringRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="ПлатежныеПорученияКОтправкеСтрокаПоискаКонтекстноеМеню" id="331"/>
+														<ExtendedTooltip name="ПлатежныеПорученияКОтправкеСтрокаПоискаРасширеннаяПодсказка" id="332"/>
+													</SearchStringAddition>
+													<ViewStatusAddition name="ПлатежныеПорученияКОтправкеСостояниеПросмотра" id="333">
+														<AdditionSource>
+															<Item>ПлатежныеПорученияКОтправке</Item>
+															<Type>ViewStatusRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="ПлатежныеПорученияКОтправкеСостояниеПросмотраКонтекстноеМеню" id="334"/>
+														<ExtendedTooltip name="ПлатежныеПорученияКОтправкеСостояниеПросмотраРасширеннаяПодсказка" id="335"/>
+													</ViewStatusAddition>
+													<SearchControlAddition name="ПлатежныеПорученияКОтправкеУправлениеПоиском" id="336">
+														<AdditionSource>
+															<Item>ПлатежныеПорученияКОтправке</Item>
+															<Type>SearchControl</Type>
+														</AdditionSource>
+														<ContextMenu name="ПлатежныеПорученияКОтправкеУправлениеПоискомКонтекстноеМеню" id="337"/>
+														<ExtendedTooltip name="ПлатежныеПорученияКОтправкеУправлениеПоискомРасширеннаяПодсказка" id="338"/>
+													</SearchControlAddition>
+													<ChildItems>
+														<CheckBoxField name="ПлатежныеПорученияКОтправкеВыгружать" id="121">
+															<DataPath>ПлатежныеПорученияКОтправке.Выгружать</DataPath>
+															<TitleLocation>None</TitleLocation>
+															<EditMode>EnterOnInput</EditMode>
+															<CheckBoxType>Auto</CheckBoxType>
+															<ContextMenu name="ПлатежныеПорученияКОтправкеВыгружатьКонтекстноеМеню" id="122"/>
+															<ExtendedTooltip name="ПлатежныеПорученияКОтправкеВыгружатьExtendedTooltip" id="244"/>
+														</CheckBoxField>
+														<InputField name="ПлатежныеПорученияКОтправкеДата" id="107">
+															<DataPath>ПлатежныеПорученияКОтправке.Дата</DataPath>
+															<ReadOnly>true</ReadOnly>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ПлатежныеПорученияКОтправкеДатаКонтекстноеМеню" id="108"/>
+															<ExtendedTooltip name="ПлатежныеПорученияКОтправкеДатаExtendedTooltip" id="245"/>
+														</InputField>
+														<InputField name="ПлатежныеПорученияКОтправкеПолучатель" id="109">
+															<DataPath>ПлатежныеПорученияКОтправке.Получатель</DataPath>
+															<ReadOnly>true</ReadOnly>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ПлатежныеПорученияКОтправкеПолучательКонтекстноеМеню" id="110"/>
+															<ExtendedTooltip name="ПлатежныеПорученияКОтправкеПолучательExtendedTooltip" id="246"/>
+														</InputField>
+														<InputField name="ПлатежныеПорученияКОтправкеСуммаДокумента" id="111">
+															<DataPath>ПлатежныеПорученияКОтправке.СуммаДокумента</DataPath>
+															<ReadOnly>true</ReadOnly>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ПлатежныеПорученияКОтправкеСуммаДокументаКонтекстноеМеню" id="112"/>
+															<ExtendedTooltip name="ПлатежныеПорученияКОтправкеСуммаДокументаExtendedTooltip" id="247"/>
+														</InputField>
+														<InputField name="ПлатежныеПорученияКОтправкеСчетОрганизации" id="113">
+															<DataPath>ПлатежныеПорученияКОтправке.СчетОрганизации</DataPath>
+															<ReadOnly>true</ReadOnly>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ПлатежныеПорученияКОтправкеСчетОрганизацииКонтекстноеМеню" id="114"/>
+															<ExtendedTooltip name="ПлатежныеПорученияКОтправкеСчетОрганизацииExtendedTooltip" id="248"/>
+														</InputField>
+														<InputField name="ПлатежныеПорученияКОтправкеСчетПолучателя" id="115">
+															<DataPath>ПлатежныеПорученияКОтправке.СчетПолучателя</DataPath>
+															<ReadOnly>true</ReadOnly>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ПлатежныеПорученияКОтправкеСчетПолучателяКонтекстноеМеню" id="116"/>
+															<ExtendedTooltip name="ПлатежныеПорученияКОтправкеСчетПолучателяExtendedTooltip" id="249"/>
+														</InputField>
+														<InputField name="ПлатежныеПорученияКОтправкеНазначениеПлатежа" id="117">
+															<DataPath>ПлатежныеПорученияКОтправке.НазначениеПлатежа</DataPath>
+															<ReadOnly>true</ReadOnly>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ПлатежныеПорученияКОтправкеНазначениеПлатежаКонтекстноеМеню" id="118"/>
+															<ExtendedTooltip name="ПлатежныеПорученияКОтправкеНазначениеПлатежаExtendedTooltip" id="250"/>
+														</InputField>
+														<InputField name="ПлатежныеПорученияКОтправкеЭлектронныйДокумент" id="119">
+															<DataPath>ПлатежныеПорученияКОтправке.ЭлектронныйДокумент</DataPath>
+															<ReadOnly>true</ReadOnly>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ПлатежныеПорученияКОтправкеЭлектронныйДокументКонтекстноеМеню" id="120"/>
+															<ExtendedTooltip name="ПлатежныеПорученияКОтправкеЭлектронныйДокументExtendedTooltip" id="251"/>
+														</InputField>
+													</ChildItems>
+												</Table>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаПлатежныеПорученияВОбработке" id="130">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Платежные поручения в обработке банка</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа платежные поручения в обработке</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<Representation>StrongSeparation</Representation>
+											<ExtendedTooltip name="ГруппаПлатежныеПорученияВОбработкеExtendedTooltip" id="252"/>
+											<ChildItems>
+												<Table name="ПлатежныеПорученияВОбработке" id="131">
+													<ChangeRowSet>false</ChangeRowSet>
+													<ChangeRowOrder>false</ChangeRowOrder>
+													<UseAlternationRowColor>true</UseAlternationRowColor>
+													<EnableStartDrag>true</EnableStartDrag>
+													<DataPath>ПлатежныеПорученияВОбработке</DataPath>
+													<RowPictureDataPath>ПлатежныеПорученияВОбработке.DefaultPicture</RowPictureDataPath>
+													<CommandSet>
+														<ExcludedCommand>Copy</ExcludedCommand>
+														<ExcludedCommand>Create</ExcludedCommand>
+														<ExcludedCommand>SetDeletionMark</ExcludedCommand>
+														<ExcludedCommand>Change</ExcludedCommand>
+														<ExcludedCommand>Delete</ExcludedCommand>
+													</CommandSet>
+													<SearchStringLocation>None</SearchStringLocation>
+													<ViewStatusLocation>None</ViewStatusLocation>
+													<SearchControlLocation>None</SearchControlLocation>
+													<AutoRefresh>false</AutoRefresh>
+													<AutoRefreshPeriod>60</AutoRefreshPeriod>
+													<Period>
+														<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+														<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+														<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+													</Period>
+													<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+													<RestoreCurrentRow>false</RestoreCurrentRow>
+													<TopLevelParent xsi:nil="true"/>
+													<ShowRoot>true</ShowRoot>
+													<AllowRootChoice>false</AllowRootChoice>
+													<UpdateOnDataChange>Auto</UpdateOnDataChange>
+													<ContextMenu name="ПлатежныеПорученияВОбработкеКонтекстноеМеню" id="132"/>
+													<AutoCommandBar name="ПлатежныеПорученияВОбработкеКоманднаяПанель" id="133">
+														<Autofill>false</Autofill>
+														<ChildItems>
+															<Button name="ПлатежныеПорученияВОбработкеПолучитьСтатусы" id="152">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Command.ПолучитьСтатусы</CommandName>
+																<Picture>
+																	<xr:Ref>CommonPicture.ЭлектронноеПисьмоИсходящее</xr:Ref>
+																	<xr:LoadTransparent>false</xr:LoadTransparent>
+																</Picture>
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Запросить статусы</v8:content>
+																	</v8:item>
+																</Title>
+																<ExtendedTooltip name="ПлатежныеПорученияВОбработкеПолучитьСтатусыExtendedTooltip" id="253"/>
+															</Button>
+															<Button name="ПлатежныеПорученияВОбработкеОбновить" id="153">
+																<Type>CommandBarButton</Type>
+																<OnlyInAllActions>true</OnlyInAllActions>
+																<CommandName>Form.Item.ПлатежныеПорученияВОбработке.StandardCommand.Refresh</CommandName>
+																<ExtendedTooltip name="ПлатежныеПорученияВОбработкеОбновитьExtendedTooltip" id="254"/>
+															</Button>
+															<ButtonGroup name="ПлатежныеПорученияВОбработкеГруппаКоманд" id="209">
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Платежные поручения в обработке группа команд</v8:content>
+																	</v8:item>
+																</Title>
+																<ToolTip>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Платежные поручения в обработке группа команд</v8:content>
+																	</v8:item>
+																</ToolTip>
+																<CommandSource>Item.ПлатежныеПорученияВОбработке</CommandSource>
+																<ExtendedTooltip name="ПлатежныеПорученияВОбработкеГруппаКомандExtendedTooltip" id="255"/>
+															</ButtonGroup>
+														</ChildItems>
+													</AutoCommandBar>
+													<ExtendedTooltip name="ПлатежныеПорученияВОбработкеExtendedTooltip" id="256"/>
+													<SearchStringAddition name="ПлатежныеПорученияВОбработкеСтрокаПоиска" id="339">
+														<AdditionSource>
+															<Item>ПлатежныеПорученияВОбработке</Item>
+															<Type>SearchStringRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="ПлатежныеПорученияВОбработкеСтрокаПоискаКонтекстноеМеню" id="340"/>
+														<ExtendedTooltip name="ПлатежныеПорученияВОбработкеСтрокаПоискаРасширеннаяПодсказка" id="341"/>
+													</SearchStringAddition>
+													<ViewStatusAddition name="ПлатежныеПорученияВОбработкеСостояниеПросмотра" id="342">
+														<AdditionSource>
+															<Item>ПлатежныеПорученияВОбработке</Item>
+															<Type>ViewStatusRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="ПлатежныеПорученияВОбработкеСостояниеПросмотраКонтекстноеМеню" id="343"/>
+														<ExtendedTooltip name="ПлатежныеПорученияВОбработкеСостояниеПросмотраРасширеннаяПодсказка" id="344"/>
+													</ViewStatusAddition>
+													<SearchControlAddition name="ПлатежныеПорученияВОбработкеУправлениеПоиском" id="345">
+														<AdditionSource>
+															<Item>ПлатежныеПорученияВОбработке</Item>
+															<Type>SearchControl</Type>
+														</AdditionSource>
+														<ContextMenu name="ПлатежныеПорученияВОбработкеУправлениеПоискомКонтекстноеМеню" id="346"/>
+														<ExtendedTooltip name="ПлатежныеПорученияВОбработкеУправлениеПоискомРасширеннаяПодсказка" id="347"/>
+													</SearchControlAddition>
+													<ChildItems>
+														<LabelField name="ПлатежныеПорученияВОбработкеДата" id="134">
+															<DataPath>ПлатежныеПорученияВОбработке.Дата</DataPath>
+															<ContextMenu name="ПлатежныеПорученияВОбработкеДатаКонтекстноеМеню" id="135"/>
+															<ExtendedTooltip name="ПлатежныеПорученияВОбработкеДатаExtendedTooltip" id="257"/>
+														</LabelField>
+														<LabelField name="ПлатежныеПорученияВОбработкеСтатусЭД" id="142">
+															<DataPath>ПлатежныеПорученияВОбработке.СтатусЭД</DataPath>
+															<ContextMenu name="ПлатежныеПорученияВОбработкеСтатусЭДКонтекстноеМеню" id="143"/>
+															<ExtendedTooltip name="ПлатежныеПорученияВОбработкеСтатусЭДExtendedTooltip" id="258"/>
+														</LabelField>
+														<LabelField name="ПлатежныеПорученияВОбработкеПолучатель" id="140">
+															<DataPath>ПлатежныеПорученияВОбработке.Получатель</DataPath>
+															<ContextMenu name="ПлатежныеПорученияВОбработкеПолучательКонтекстноеМеню" id="141"/>
+															<ExtendedTooltip name="ПлатежныеПорученияВОбработкеПолучательExtendedTooltip" id="259"/>
+														</LabelField>
+														<LabelField name="ПлатежныеПорученияВОбработкеСуммаДокумента" id="144">
+															<DataPath>ПлатежныеПорученияВОбработке.СуммаДокумента</DataPath>
+															<ContextMenu name="ПлатежныеПорученияВОбработкеСуммаДокументаКонтекстноеМеню" id="145"/>
+															<ExtendedTooltip name="ПлатежныеПорученияВОбработкеСуммаДокументаExtendedTooltip" id="260"/>
+														</LabelField>
+														<LabelField name="ПлатежныеПорученияВОбработкеНазначениеПлатежа" id="136">
+															<DataPath>ПлатежныеПорученияВОбработке.НазначениеПлатежа</DataPath>
+															<ContextMenu name="ПлатежныеПорученияВОбработкеНазначениеПлатежаКонтекстноеМеню" id="137"/>
+															<ExtendedTooltip name="ПлатежныеПорученияВОбработкеНазначениеПлатежаExtendedTooltip" id="261"/>
+														</LabelField>
+														<LabelField name="ПлатежныеПорученияВОбработкеНомер" id="138">
+															<DataPath>ПлатежныеПорученияВОбработке.Номер</DataPath>
+															<ContextMenu name="ПлатежныеПорученияВОбработкеНомерКонтекстноеМеню" id="139"/>
+															<ExtendedTooltip name="ПлатежныеПорученияВОбработкеНомерExtendedTooltip" id="262"/>
+														</LabelField>
+														<LabelField name="ПлатежныеПорученияВОбработкеСчетОрганизации" id="146">
+															<DataPath>ПлатежныеПорученияВОбработке.СчетОрганизации</DataPath>
+															<ContextMenu name="ПлатежныеПорученияВОбработкеСчетОрганизацииКонтекстноеМеню" id="147"/>
+															<ExtendedTooltip name="ПлатежныеПорученияВОбработкеСчетОрганизацииExtendedTooltip" id="263"/>
+														</LabelField>
+														<LabelField name="ПлатежныеПорученияВОбработкеСчетПолучателя" id="148">
+															<DataPath>ПлатежныеПорученияВОбработке.СчетПолучателя</DataPath>
+															<ContextMenu name="ПлатежныеПорученияВОбработкеСчетПолучателяКонтекстноеМеню" id="149"/>
+															<ExtendedTooltip name="ПлатежныеПорученияВОбработкеСчетПолучателяExtendedTooltip" id="264"/>
+														</LabelField>
+														<LabelField name="ПлатежныеПорученияВОбработкеЭлектронныйДокумент" id="150">
+															<DataPath>ПлатежныеПорученияВОбработке.ЭлектронныйДокумент</DataPath>
+															<ContextMenu name="ПлатежныеПорученияВОбработкеЭлектронныйДокументКонтекстноеМеню" id="151"/>
+															<ExtendedTooltip name="ПлатежныеПорученияВОбработкеЭлектронныйДокументExtendedTooltip" id="265"/>
+														</LabelField>
+													</ChildItems>
+												</Table>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</Page>
+								<Page name="СбербанкПолучение" id="156">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Получение</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сбербанк получение</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="СбербанкПолучениеExtendedTooltip" id="266"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаВыпискиБанка" id="157">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Выписки банка</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа выписки банка</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаВыпискиБанкаExtendedTooltip" id="267"/>
+											<ChildItems>
+												<UsualGroup name="ГруппаКоманд" id="183">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа команд</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа команд</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Group>Horizontal</Group>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаКомандExtendedTooltip" id="268"/>
+													<ChildItems>
+														<UsualGroup name="ГруппаПараметровЗапросаСбербанк" id="175">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Отправка запроса выписки</v8:content>
+																</v8:item>
+															</Title>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Группа параметров запроса</v8:content>
+																</v8:item>
+															</ToolTip>
+															<Group>Vertical</Group>
+															<Representation>StrongSeparation</Representation>
+															<ExtendedTooltip name="ГруппаПараметровЗапросаСбербанкExtendedTooltip" id="269"/>
+														</UsualGroup>
+														<UsualGroup name="ГруппаПолучениеВыписки" id="184">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Получение готовых выписок</v8:content>
+																</v8:item>
+															</Title>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Группа получение выписки</v8:content>
+																</v8:item>
+															</ToolTip>
+															<Width>21</Width>
+															<Group>Vertical</Group>
+															<Representation>StrongSeparation</Representation>
+															<ExtendedTooltip name="ГруппаПолучениеВыпискиExtendedTooltip" id="270"/>
+														</UsualGroup>
+													</ChildItems>
+												</UsualGroup>
+												<UsualGroup name="ГруппаЗапросСбербанк" id="176">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа запрос</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа запрос</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Group>Horizontal</Group>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаЗапросСбербанкExtendedTooltip" id="271"/>
+													<ChildItems>
+														<InputField name="ПериодСбербанк" id="177">
+															<DataPath>Период</DataPath>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Запросить выписку за период</v8:content>
+																</v8:item>
+															</Title>
+															<Width>18</Width>
+															<HorizontalStretch>false</HorizontalStretch>
+															<AutoMarkIncomplete>true</AutoMarkIncomplete>
+															<ContextMenu name="ПериодСбербанкКонтекстноеМеню" id="178"/>
+															<ExtendedTooltip name="ПериодСбербанкExtendedTooltip" id="272"/>
+															<Events>
+																<Event name="OnChange">ПериодПриИзменении</Event>
+															</Events>
+														</InputField>
+														<Button name="ЗапроситьВыпискуСбербанк" id="181">
+															<Type>UsualButton</Type>
+															<Representation>PictureAndText</Representation>
+															<CommandName>Form.Command.ЗапроситьВыпискуСбербанк</CommandName>
+															<Picture>
+																<xr:Ref>CommonPicture.ЭлектронноеПисьмоИсходящее</xr:Ref>
+																<xr:LoadTransparent>false</xr:LoadTransparent>
+															</Picture>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Отправить запрос</v8:content>
+																</v8:item>
+															</Title>
+															<ExtendedTooltip name="ЗапроситьВыпискуСбербанкExtendedTooltip" id="273"/>
+														</Button>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
+										<Table name="ВыпискаБанкаСбербанк" id="195">
+											<ReadOnly>true</ReadOnly>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
+											<EnableStartDrag>true</EnableStartDrag>
+											<DataPath>ВыпискаБанкаСбербанк</DataPath>
+											<RowPictureDataPath>ВыпискаБанкаСбербанк.DefaultPicture</RowPictureDataPath>
+											<CommandSet>
+												<ExcludedCommand>Copy</ExcludedCommand>
+												<ExcludedCommand>Create</ExcludedCommand>
+												<ExcludedCommand>Refresh</ExcludedCommand>
+												<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+												<ExcludedCommand>Choose</ExcludedCommand>
+												<ExcludedCommand>SetDeletionMark</ExcludedCommand>
+												<ExcludedCommand>Change</ExcludedCommand>
+												<ExcludedCommand>Delete</ExcludedCommand>
+											</CommandSet>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<AutoRefresh>false</AutoRefresh>
+											<AutoRefreshPeriod>60</AutoRefreshPeriod>
+											<Period>
+												<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+												<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+												<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+											</Period>
+											<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+											<RestoreCurrentRow>false</RestoreCurrentRow>
+											<TopLevelParent xsi:nil="true"/>
+											<ShowRoot>true</ShowRoot>
+											<AllowRootChoice>false</AllowRootChoice>
+											<UpdateOnDataChange>Auto</UpdateOnDataChange>
+											<ContextMenu name="ВыпискаБанкаСбербанкКонтекстноеМеню" id="196"/>
+											<AutoCommandBar name="ВыпискаБанкаСбербанкКоманднаяПанель" id="197">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="ПолучитьВыписку" id="185">
+														<Type>CommandBarButton</Type>
+														<Representation>PictureAndText</Representation>
+														<CommandName>Form.Command.ПолучитьВыписку</CommandName>
+														<Picture>
+															<xr:Ref>StdPicture.Refresh</xr:Ref>
+															<xr:LoadTransparent>true</xr:LoadTransparent>
+														</Picture>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Обновить</v8:content>
+															</v8:item>
+														</Title>
+														<ExtendedTooltip name="ПолучитьВыпискуExtendedTooltip" id="274"/>
+													</Button>
+													<Button name="ВыпискаБанкаСбербанкВыбратьПериод" id="208">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.ВыбратьПериод</CommandName>
+														<ExtendedTooltip name="ВыпискаБанкаСбербанкВыбратьПериодExtendedTooltip" id="275"/>
+													</Button>
+													<ButtonGroup name="ВыпискаБанкаСбербанкГруппаКоманд" id="210">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Выписка банка сбербанк группа команд</v8:content>
+															</v8:item>
+														</Title>
+														<ToolTip>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Выписка банка сбербанк группа команд</v8:content>
+															</v8:item>
+														</ToolTip>
+														<CommandSource>Item.ВыпискаБанкаСбербанк</CommandSource>
+														<ExtendedTooltip name="ВыпискаБанкаСбербанкГруппаКомандExtendedTooltip" id="276"/>
+													</ButtonGroup>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ВыпискаБанкаСбербанкExtendedTooltip" id="277"/>
+											<SearchStringAddition name="ВыпискаБанкаСбербанкСтрокаПоиска" id="348">
+												<AdditionSource>
+													<Item>ВыпискаБанкаСбербанк</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ВыпискаБанкаСбербанкСтрокаПоискаКонтекстноеМеню" id="349"/>
+												<ExtendedTooltip name="ВыпискаБанкаСбербанкСтрокаПоискаРасширеннаяПодсказка" id="350"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ВыпискаБанкаСбербанкСостояниеПросмотра" id="351">
+												<AdditionSource>
+													<Item>ВыпискаБанкаСбербанк</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ВыпискаБанкаСбербанкСостояниеПросмотраКонтекстноеМеню" id="352"/>
+												<ExtendedTooltip name="ВыпискаБанкаСбербанкСостояниеПросмотраРасширеннаяПодсказка" id="353"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ВыпискаБанкаСбербанкУправлениеПоиском" id="354">
+												<AdditionSource>
+													<Item>ВыпискаБанкаСбербанк</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ВыпискаБанкаСбербанкУправлениеПоискомКонтекстноеМеню" id="355"/>
+												<ExtendedTooltip name="ВыпискаБанкаСбербанкУправлениеПоискомРасширеннаяПодсказка" id="356"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<LabelField name="ВыпискаБанкаСбербанкДата" id="204">
+													<DataPath>ВыпискаБанкаСбербанк.ДатаСоздания</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Дата</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ВыпискаБанкаСбербанкДатаКонтекстноеМеню" id="205"/>
+													<ExtendedTooltip name="ВыпискаБанкаСбербанкДатаExtendedTooltip" id="278"/>
+												</LabelField>
+												<LabelField name="ВыпискаБанкаСбербанкЭлектронныйДокумент" id="202">
+													<DataPath>ВыпискаБанкаСбербанк.ЭлектронныйДокумент</DataPath>
+													<ContextMenu name="ВыпискаБанкаСбербанкЭлектронныйДокументКонтекстноеМеню" id="203"/>
+													<ExtendedTooltip name="ВыпискаБанкаСбербанкЭлектронныйДокументExtendedTooltip" id="279"/>
+												</LabelField>
+												<LabelField name="ВыпискаБанкаСбербанкСтатус" id="206">
+													<DataPath>ВыпискаБанкаСбербанк.Статус</DataPath>
+													<ContextMenu name="ВыпискаБанкаСбербанкСтатусКонтекстноеМеню" id="207"/>
+													<ExtendedTooltip name="ВыпискаБанкаСбербанкСтатусExtendedTooltip" id="280"/>
+												</LabelField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+								<Page name="Ошибка" id="187">
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Ошибка</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Ошибка</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ОшибкаExtendedTooltip" id="281"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаКомментарийОткрытьНастройкиОбменаЭлектроннымиДокументами" id="190">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа комментарий открыть настройки обмена электронными документами</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа комментарий открыть настройки обмена электронными документами</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Width>86</Width>
+											<HorizontalStretch>false</HorizontalStretch>
+											<Group>Horizontal</Group>
+											<Representation>StrongSeparation</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаКомментарийОткрытьНастройкиОбменаЭлектроннымиДокументамиExtendedTooltip" id="282"/>
+											<ChildItems>
+												<PictureDecoration name="ДекорацияСообщение" id="191">
+													<Width>2</Width>
+													<Height>1</Height>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Декорация сообщение</v8:content>
+														</v8:item>
+													</Title>
+													<Picture>
+														<xr:Ref>CommonPicture.Информация02</xr:Ref>
+														<xr:LoadTransparent>false</xr:LoadTransparent>
+													</Picture>
+													<ContextMenu name="ДекорацияСообщениеКонтекстноеМеню" id="192"/>
+													<ExtendedTooltip name="ДекорацияСообщениеExtendedTooltip" id="283"/>
+												</PictureDecoration>
+												<LabelDecoration name="Комментарий" id="193">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Работа дистанционного обслуживания "Сбербанк-онлайн" возможна только с использованием толстого клиента.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="КомментарийКонтекстноеМеню" id="194"/>
+													<ExtendedTooltip name="КомментарийExtendedTooltip" id="284"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</Page>
+							</ChildItems>
+						</Pages>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаАсинхронныйОбмен" id="285">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница асинхронный обмен</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница асинхронный обмен</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаАсинхронныйОбменExtendedTooltip" id="286"/>
+					<ChildItems>
+						<UsualGroup name="ПараметрыЗапроса" id="287">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Параметры запроса выписки</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа параметров запроса</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>StrongSeparation</Representation>
+							<ExtendedTooltip name="ПараметрыЗапросаExtendedTooltip" id="288"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаЗапросАсинхронно" id="289">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа запрос</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа запрос</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЗапросАсинхронноExtendedTooltip" id="290"/>
+									<ChildItems>
+										<InputField name="ПериодАсинхронно" id="291">
+											<DataPath>Период</DataPath>
+											<HorizontalStretch>false</HorizontalStretch>
+											<AutoMarkIncomplete>true</AutoMarkIncomplete>
+											<ContextMenu name="ПериодАсинхронноКонтекстноеМеню" id="292"/>
+											<ExtendedTooltip name="ПериодАсинхронноExtendedTooltip" id="293"/>
+											<Events>
+												<Event name="OnChange">ПериодПриИзменении</Event>
+											</Events>
+										</InputField>
+										<Button name="ЗапроситьВыпискуАсинхронно" id="294">
+											<Type>UsualButton</Type>
+											<Representation>PictureAndText</Representation>
+											<CommandName>Form.Command.ЗапроситьВыписку</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.ЭлектронноеПисьмоВходящее</xr:Ref>
+												<xr:LoadTransparent>false</xr:LoadTransparent>
+											</Picture>
+											<ExtendedTooltip name="ЗапроситьВыпискуАсинхронноExtendedTooltip" id="295"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<Table name="ВыпискиБанкаАсинхронныйОбмен" id="296">
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<EnableStartDrag>true</EnableStartDrag>
+							<DataPath>ВыпискиБанкаАсинхронныйОбмен</DataPath>
+							<RowPictureDataPath>ВыпискиБанкаАсинхронныйОбмен.DefaultPicture</RowPictureDataPath>
+							<CommandSet>
+								<ExcludedCommand>Copy</ExcludedCommand>
+								<ExcludedCommand>Create</ExcludedCommand>
+								<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+								<ExcludedCommand>Choose</ExcludedCommand>
+								<ExcludedCommand>SetDeletionMark</ExcludedCommand>
+								<ExcludedCommand>Change</ExcludedCommand>
+								<ExcludedCommand>Delete</ExcludedCommand>
+							</CommandSet>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<ContextMenu name="ВыпискиБанкаАсинхронныйОбменКонтекстноеМеню" id="297"/>
+							<AutoCommandBar name="ВыпискиБанкаАсинхронныйОбменКоманднаяПанель" id="298">
+								<ChildItems>
+									<Button name="УдалитьПолученныеПакеты" id="309">
+										<Type>CommandBarButton</Type>
+										<OnlyInAllActions>false</OnlyInAllActions>
+										<CommandName>11:409b9a53-7f7e-4178-86c1-33176c7c7a7a</CommandName>
+										<ExtendedTooltip name="УдалитьПолученныеПакетыExtendedTooltip" id="310"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ВыпискиБанкаАсинхронныйОбменРасширеннаяПодсказка" id="299"/>
+							<SearchStringAddition name="ВыпискиБанкаАсинхронныйОбменСтрокаПоиска" id="357">
+								<AdditionSource>
+									<Item>ВыпискиБанкаАсинхронныйОбмен</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВыпискиБанкаАсинхронныйОбменСтрокаПоискаКонтекстноеМеню" id="358"/>
+								<ExtendedTooltip name="ВыпискиБанкаАсинхронныйОбменСтрокаПоискаРасширеннаяПодсказка" id="359"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ВыпискиБанкаАсинхронныйОбменСостояниеПросмотра" id="360">
+								<AdditionSource>
+									<Item>ВыпискиБанкаАсинхронныйОбмен</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВыпискиБанкаАсинхронныйОбменСостояниеПросмотраКонтекстноеМеню" id="361"/>
+								<ExtendedTooltip name="ВыпискиБанкаАсинхронныйОбменСостояниеПросмотраРасширеннаяПодсказка" id="362"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ВыпискиБанкаАсинхронныйОбменУправлениеПоиском" id="363">
+								<AdditionSource>
+									<Item>ВыпискиБанкаАсинхронныйОбмен</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ВыпискиБанкаАсинхронныйОбменУправлениеПоискомКонтекстноеМеню" id="364"/>
+								<ExtendedTooltip name="ВыпискиБанкаАсинхронныйОбменУправлениеПоискомРасширеннаяПодсказка" id="365"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="ChoiceProcessing">ВыпискиБанкаАсинхронныйОбменОбработкаВыбора</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="ВыпискиБанкаАснхронныйОбменДатаСоздания" id="300">
+									<DataPath>ВыпискиБанкаАсинхронныйОбмен.ДатаСоздания</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Дата</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ВыпискиБанкаАснхронныйОбменДатаСозданияКонтекстноеМеню" id="301"/>
+									<ExtendedTooltip name="ВыпискиБанкаАснхронныйОбменДатаСозданияExtendedTooltip" id="302"/>
+								</LabelField>
+								<LabelField name="ВыпискиБанкаАснхронныйОбменЭлектронныйДокумент" id="303">
+									<DataPath>ВыпискиБанкаАсинхронныйОбмен.ЭлектронныйДокумент</DataPath>
+									<ContextMenu name="ВыпискиБанкаАснхронныйОбменЭлектронныйДокументКонтекстноеМеню" id="304"/>
+									<ExtendedTooltip name="ВыпискиБанкаАснхронныйОбменЭлектронныйДокументExtendedTooltip" id="305"/>
+								</LabelField>
+								<LabelField name="ВыпискиБанкаАснхронныйОбменСтатус" id="306">
+									<DataPath>ВыпискиБанкаАсинхронныйОбмен.Статус</DataPath>
+									<ContextMenu name="ВыпискиБанкаАснхронныйОбменСтатусКонтекстноеМеню" id="307"/>
+									<ExtendedTooltip name="ВыпискиБанкаАснхронныйОбменСтатусExtendedTooltip" id="308"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ОбменЭлектроннымиДокументамиСБанком</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Save>
+				<Field>Объект.СоглашениеЭД</Field>
+				<Field>Объект.БанковскийСчет</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="Период" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>Период</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ВыпискиБанка" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выписки банка</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<UseAlways>
+				<Field>ВыпискиБанка.СоглашениеЭД</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	ЭДПрисоединенныеФайлы.ДатаСоздания КАК ДатаОтправки,
+	ЭДПрисоединенныеФайлы.Ссылка КАК ВыпискаБанка,
+	ЭДПрисоединенныеФайлы.СоглашениеЭД
+ИЗ
+	Справочник.ЭДПрисоединенныеФайлы КАК ЭДПрисоединенныеФайлы
+ГДЕ
+	ЭДПрисоединенныеФайлы.ВидЭД = ЗНАЧЕНИЕ(Перечисление.ВидыЭД.ВыпискаБанка)
+	И НЕ ЭДПрисоединенныеФайлы.ПометкаУдаления</QueryText>
+				<MainTable>Catalog.ЭДПрисоединенныеФайлы</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:field>ДатаОтправки</dcsset:field>
+							<dcsset:orderType>Desc</dcsset:orderType>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ПлатежныеПорученияКОтправке" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Платежные поручения к отправке</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Дата" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="Получатель" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Получатель</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:CatalogRef</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="СуммаДокумента" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма документа</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СчетОрганизации" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Счет организации</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:CatalogRef</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="СчетПолучателя" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Счет получателя</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:CatalogRef</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="НазначениеПлатежа" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Назначение платежа</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЭлектронныйДокумент" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Электронный документ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ЭДПрисоединенныеФайлы</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Выгружать" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выгружать</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ПлатежныеПорученияВОбработке" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Платежные поручения в обработке</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<UseAlways>
+				<Field>ПлатежныеПорученияВОбработке.СоглашениеЭД</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	СостоянияЭД.СсылкаНаОбъект.Контрагент КАК Получатель,
+	СостоянияЭД.СсылкаНаОбъект.Номер КАК Номер,
+	СостоянияЭД.СсылкаНаОбъект.Дата КАК Дата,
+	СостоянияЭД.СсылкаНаОбъект.СчетКонтрагента КАК СчетПолучателя,
+	СостоянияЭД.СсылкаНаОбъект.СчетОрганизации КАК СчетОрганизации,
+	ЭДПрисоединенныеФайлы.СуммаДокумента КАК СуммаДокумента,
+	ЭДПрисоединенныеФайлы.ДополнительнаяИнформация КАК НазначениеПлатежа,
+	ЭДПрисоединенныеФайлы.Ссылка КАК ЭлектронныйДокумент,
+	ЭДПрисоединенныеФайлы.СтатусЭД КАК СтатусЭД,
+	ЭДПрисоединенныеФайлы.СоглашениеЭД
+ИЗ
+	РегистрСведений.СостоянияЭД КАК СостоянияЭД
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.ЭДПрисоединенныеФайлы КАК ЭДПрисоединенныеФайлы
+		ПО СостоянияЭД.ЭлектронныйДокумент = ЭДПрисоединенныеФайлы.Ссылка
+ГДЕ
+	(СостоянияЭД.СостояниеВерсииЭД = ЗНАЧЕНИЕ(Перечисление.СостоянияВерсийЭД.ОжидаетсяИсполнение)
+			ИЛИ СостоянияЭД.СостояниеВерсииЭД = ЗНАЧЕНИЕ(Перечисление.СостоянияВерсийЭД.ОжидаетсяИзвещениеОПолучении))
+	И ЭДПрисоединенныеФайлы.ВидЭД = ЗНАЧЕНИЕ(Перечисление.ВидыЭД.ПлатежноеПоручение)</QueryText>
+				<MainTable>Catalog.ЭДПрисоединенныеФайлы</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ВыпискаБанкаСбербанк" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выписка банка сбербанк</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<UseAlways>
+				<Field>ВыпискаБанкаСбербанк.СоглашениеЭД</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	ЭДПрисоединенныеФайлы.Ссылка КАК ЭлектронныйДокумент,
+	ЭДПрисоединенныеФайлы.СтатусЭД КАК Статус,
+	ЭДПрисоединенныеФайлы.ДатаСоздания,
+	ЭДПрисоединенныеФайлы.СоглашениеЭД
+ИЗ
+	Справочник.ЭДПрисоединенныеФайлы КАК ЭДПрисоединенныеФайлы
+ГДЕ
+	(ЭДПрисоединенныеФайлы.ВидЭД = ЗНАЧЕНИЕ(Перечисление.ВидыЭД.ЗапросВыписки)
+			ИЛИ ЭДПрисоединенныеФайлы.ВидЭД = ЗНАЧЕНИЕ(Перечисление.ВидыЭД.ВыпискаБанка))</QueryText>
+				<MainTable>Catalog.ЭДПрисоединенныеФайлы</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:field>ДатаСоздания</dcsset:field>
+							<dcsset:orderType>Desc</dcsset:orderType>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ПериодОтбора" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период отбора</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+			<Save>
+				<Field>ПериодОтбора</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ПрограммаБанка" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Программа банка</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ПрограммыБанка</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВыпискиБанкаАсинхронныйОбмен" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выписка банка сбербанк</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<UseAlways>
+				<Field>ВыпискиБанкаАсинхронныйОбмен.СоглашениеЭД</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	ЭДПрисоединенныеФайлы.Ссылка КАК ЭлектронныйДокумент,
+	ЭДПрисоединенныеФайлы.СтатусЭД КАК Статус,
+	ЭДПрисоединенныеФайлы.ДатаСоздания,
+	ЭДПрисоединенныеФайлы.СоглашениеЭД
+ИЗ
+	Справочник.ЭДПрисоединенныеФайлы КАК ЭДПрисоединенныеФайлы
+ГДЕ
+	(ЭДПрисоединенныеФайлы.ВидЭД = ЗНАЧЕНИЕ(Перечисление.ВидыЭД.ЗапросВыписки)
+			ИЛИ ЭДПрисоединенныеФайлы.ВидЭД = ЗНАЧЕНИЕ(Перечисление.ВидыЭД.ВыпискаБанка))
+	И НЕ ЭДПрисоединенныеФайлы.СтатусЭД = ЗНАЧЕНИЕ(Перечисление.СтатусыЭД.Обработан)</QueryText>
+				<MainTable>Catalog.ЭДПрисоединенныеФайлы</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:field>ДатаСоздания</dcsset:field>
+							<dcsset:orderType>Desc</dcsset:orderType>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>БанковскийСчет</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.БанковскийСчет</dcsset:left>
+						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветТекста</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">style:ФайлЗанятыйДругимПользователем</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Текст</dcscor:parameter>
+						<dcscor:value xsi:type="xs:string">по всем счетам</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="ЗапроситьВыписку" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запросить выписку</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запросить выписку</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗапроситьВыписку</Action>
+		</Command>
+		<Command name="ОтметитьВыделенные" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметить выделенные</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметить выделенные строки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.CheckAll</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ОтметитьВыделенные</Action>
+		</Command>
+		<Command name="СнятьОтметкуСоВсехСтрок" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять отметку со всех строк</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять отметку со всех строк</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.UncheckAll</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СнятьОтметкуСоВсехСтрок</Action>
+		</Command>
+		<Command name="ОтправитьОтмеченные" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить отмеченные</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить отмеченные</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ЭлектронноеПисьмоИсходящее</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>ОтправитьОтмеченные</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="Обновить" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>Обновить</Action>
+		</Command>
+		<Command name="ПолучитьСтатусы" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить статусы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить статусы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.Информация</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>ПолучитьСтатусы</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="ПолучитьВыписку" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить выписку</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить выписку</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьВыписку</Action>
+		</Command>
+		<Command name="ТестСвязи" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тест связи</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тест связи</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ТестСвязи</Action>
+		</Command>
+		<Command name="ЗапроситьВыпискуСбербанк" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запросить выписку</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запросить выписку сбербанк</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗапроситьВыпискуСбербанк</Action>
+		</Command>
+		<Command name="ВыбратьПериод" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать период</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать период</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.SetDateInterval</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ВыбратьПериод</Action>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="ОткрытьСтраницу">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>

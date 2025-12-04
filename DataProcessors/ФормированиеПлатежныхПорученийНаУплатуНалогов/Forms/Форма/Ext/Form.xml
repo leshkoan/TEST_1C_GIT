@@ -1,0 +1,1276 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.1">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Формирование платежных поручений на уплату налогов и взносов</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<CommandBarLocation>Bottom</CommandBarLocation>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<HorizontalAlign>Right</HorizontalAlign>
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаСформировать" id="43">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Сформировать</CommandName>
+				<ExtendedTooltip name="ФормаСформироватьExtendedTooltip" id="137"/>
+			</Button>
+			<Button name="ФормаЗакрыть" id="93">
+				<Type>CommandBarButton</Type>
+				<Representation>Text</Representation>
+				<CommandName>Form.StandardCommand.Close</CommandName>
+				<ExtendedTooltip name="ФормаЗакрытьExtendedTooltip" id="138"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Организация" id="1">
+			<DataPath>Объект.Организация</DataPath>
+			<ContextMenu name="ОрганизацияКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="139"/>
+			<Events>
+				<Event name="OnChange">ОрганизацияПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="СчетОрганизации" id="3">
+			<DataPath>Объект.СчетОрганизации</DataPath>
+			<ChoiceParameterLinks>
+				<xr:Link>
+					<xr:Name>Отбор.ВалютаДенежныхСредств</xr:Name>
+					<xr:DataPath xsi:type="xs:string">ВалютаРегламентированногоУчета</xr:DataPath>
+					<xr:ValueChange>Clear</xr:ValueChange>
+				</xr:Link>
+			</ChoiceParameterLinks>
+			<ContextMenu name="СчетОрганизацииКонтекстноеМеню" id="4"/>
+			<ExtendedTooltip name="СчетОрганизацииExtendedTooltip" id="140"/>
+		</InputField>
+		<Pages name="ГруппаСтраницы" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>None</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаСтраницыExtendedTooltip" id="141"/>
+			<ChildItems>
+				<Page name="ГруппаДанныеОбОстатках" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Данные об остатках</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Данные об остатках</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаДанныеОбОстаткахExtendedTooltip" id="142"/>
+					<ChildItems>
+						<InputField name="ДатаОстатков" id="5">
+							<DataPath>Объект.ДатаОстатков</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Остатки  на  дату</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ДатаОстатковКонтекстноеМеню" id="6"/>
+							<ExtendedTooltip name="ДатаОстатковExtendedTooltip" id="143"/>
+						</InputField>
+						<Table name="БухОстатки" id="10">
+							<ChangeRowSet>false</ChangeRowSet>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.БухОстатки</DataPath>
+							<CommandSet>
+								<ExcludedCommand>Copy</ExcludedCommand>
+								<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+								<ExcludedCommand>Delete</ExcludedCommand>
+								<ExcludedCommand>EndEdit</ExcludedCommand>
+								<ExcludedCommand>Add</ExcludedCommand>
+								<ExcludedCommand>Change</ExcludedCommand>
+							</CommandSet>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="БухОстаткиКонтекстноеМеню" id="11"/>
+							<AutoCommandBar name="БухОстаткиКоманднаяПанель" id="12">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="БухОстаткиЗаполнить" id="35">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.БухОстаткиЗаполнить</CommandName>
+										<ExtendedTooltip name="БухОстаткиЗаполнитьExtendedTooltip" id="144"/>
+									</Button>
+									<Button name="БухОстаткиПереместитьВверх" id="36">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.БухОстатки.StandardCommand.MoveUp</CommandName>
+										<ExtendedTooltip name="БухОстаткиПереместитьВверхExtendedTooltip" id="145"/>
+									</Button>
+									<Button name="БухОстаткиПереместитьВниз" id="37">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.БухОстатки.StandardCommand.MoveDown</CommandName>
+										<ExtendedTooltip name="БухОстаткиПереместитьВнизExtendedTooltip" id="146"/>
+									</Button>
+									<Button name="БухОстаткиСортироватьСписокПоВозрастанию" id="38">
+										<Type>CommandBarButton</Type>
+										<OnlyInAllActions>true</OnlyInAllActions>
+										<CommandName>Form.Item.БухОстатки.StandardCommand.SortListAsc</CommandName>
+										<ExtendedTooltip name="БухОстаткиСортироватьСписокПоВозрастаниюExtendedTooltip" id="147"/>
+									</Button>
+									<Button name="БухОстаткиСортироватьСписокПоУбыванию" id="39">
+										<Type>CommandBarButton</Type>
+										<OnlyInAllActions>true</OnlyInAllActions>
+										<CommandName>Form.Item.БухОстатки.StandardCommand.SortListDesc</CommandName>
+										<ExtendedTooltip name="БухОстаткиСортироватьСписокПоУбываниюExtendedTooltip" id="148"/>
+									</Button>
+									<ButtonGroup name="ГруппаФлажки" id="42">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группа флажки</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Флажки</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="ГруппаФлажкиExtendedTooltip" id="149"/>
+										<ChildItems>
+											<Button name="БухОстаткиБухОстаткиОтметитьВсе" id="40">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.БухОстаткиОтметитьВсе</CommandName>
+												<ExtendedTooltip name="БухОстаткиБухОстаткиОтметитьВсеExtendedTooltip" id="150"/>
+											</Button>
+											<Button name="БухОстаткиБухОстаткиСнятьВсе" id="41">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.БухОстаткиСнятьВсе</CommandName>
+												<ExtendedTooltip name="БухОстаткиБухОстаткиСнятьВсеExtendedTooltip" id="151"/>
+											</Button>
+										</ChildItems>
+									</ButtonGroup>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="БухОстаткиExtendedTooltip" id="152"/>
+							<SearchStringAddition name="БухОстаткиСтрокаПоиска" id="203">
+								<AdditionSource>
+									<Item>БухОстатки</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="БухОстаткиСтрокаПоискаКонтекстноеМеню" id="204"/>
+								<ExtendedTooltip name="БухОстаткиСтрокаПоискаРасширеннаяПодсказка" id="205"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="БухОстаткиСостояниеПросмотра" id="206">
+								<AdditionSource>
+									<Item>БухОстатки</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="БухОстаткиСостояниеПросмотраКонтекстноеМеню" id="207"/>
+								<ExtendedTooltip name="БухОстаткиСостояниеПросмотраРасширеннаяПодсказка" id="208"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="БухОстаткиУправлениеПоиском" id="209">
+								<AdditionSource>
+									<Item>БухОстатки</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="БухОстаткиУправлениеПоискомКонтекстноеМеню" id="210"/>
+								<ExtendedTooltip name="БухОстаткиУправлениеПоискомРасширеннаяПодсказка" id="211"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="BeforeRowChange">БухОстаткиПередНачаломИзменения</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="БухОстаткиНомерСтроки" id="13">
+									<DataPath>Объект.БухОстатки.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<Width>3</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ContextMenu name="БухОстаткиНомерСтрокиКонтекстноеМеню" id="14"/>
+									<ExtendedTooltip name="БухОстаткиНомерСтрокиExtendedTooltip" id="153"/>
+								</LabelField>
+								<CheckBoxField name="БухОстаткиОплатить" id="15">
+									<DataPath>Объект.БухОстатки.Оплатить</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="БухОстаткиОплатитьКонтекстноеМеню" id="16"/>
+									<ExtendedTooltip name="БухОстаткиОплатитьExtendedTooltip" id="154"/>
+									<Events>
+										<Event name="OnChange">БухОстаткиОплатитьПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<ColumnGroup name="БухОстаткиГруппаСчетПодразделение" id="201">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Счет / Подразделение</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="БухОстаткиГруппаСчетПодразделениеРасширеннаяПодсказка" id="202"/>
+									<ChildItems>
+										<InputField name="БухОстаткиСчетУчета" id="17">
+											<DataPath>Объект.БухОстатки.СчетУчета</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Счет</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<Width>30</Width>
+											<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+											<ContextMenu name="БухОстаткиСчетУчетаКонтекстноеМеню" id="18"/>
+											<ExtendedTooltip name="БухОстаткиСчетУчетаExtendedTooltip" id="156"/>
+											<Events>
+												<Event name="OnChange">БухОстаткиСчетУчетаПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="БухОстаткиПодразделение" id="25">
+											<DataPath>Объект.БухОстатки.Подразделение</DataPath>
+											<UserVisible>
+												<xr:Common>false</xr:Common>
+											</UserVisible>
+											<EditMode>EnterOnInput</EditMode>
+											<ShowInHeader>false</ShowInHeader>
+											<ShowInFooter>false</ShowInFooter>
+											<Width>16</Width>
+											<HorizontalStretch>false</HorizontalStretch>
+											<BackColor>#F0F0F0</BackColor>
+											<ContextMenu name="БухОстаткиПодразделениеКонтекстноеМеню" id="26"/>
+											<ExtendedTooltip name="БухОстаткиПодразделениеExtendedTooltip" id="157"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="ГруппаСубконто" id="34">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Субконто</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Субконто</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Width>32</Width>
+									<ExtendedTooltip name="ГруппаСубконтоExtendedTooltip" id="158"/>
+									<ChildItems>
+										<InputField name="БухОстаткиСубконто1" id="19">
+											<DataPath>Объект.БухОстатки.Субконто1</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Субконто</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<Width>30</Width>
+											<ContextMenu name="БухОстаткиСубконто1КонтекстноеМеню" id="20"/>
+											<ExtendedTooltip name="БухОстаткиСубконто1ExtendedTooltip" id="159"/>
+										</InputField>
+										<InputField name="БухОстаткиСубконто2" id="21">
+											<DataPath>Объект.БухОстатки.Субконто2</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<EditMode>EnterOnInput</EditMode>
+											<ShowInHeader>false</ShowInHeader>
+											<ShowInFooter>false</ShowInFooter>
+											<Width>30</Width>
+											<ContextMenu name="БухОстаткиСубконто2КонтекстноеМеню" id="22"/>
+											<ExtendedTooltip name="БухОстаткиСубконто2ExtendedTooltip" id="160"/>
+										</InputField>
+										<InputField name="БухОстаткиСубконто3" id="23">
+											<DataPath>Объект.БухОстатки.Субконто3</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<EditMode>EnterOnInput</EditMode>
+											<ShowInHeader>false</ShowInHeader>
+											<ShowInFooter>false</ShowInFooter>
+											<Width>30</Width>
+											<ContextMenu name="БухОстаткиСубконто3КонтекстноеМеню" id="24"/>
+											<ExtendedTooltip name="БухОстаткиСубконто3ExtendedTooltip" id="161"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<InputField name="БухОстаткиСумма" id="27">
+									<DataPath>Объект.БухОстатки.Сумма</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<Width>12</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ContextMenu name="БухОстаткиСуммаКонтекстноеМеню" id="28"/>
+									<ExtendedTooltip name="БухОстаткиСуммаExtendedTooltip" id="162"/>
+									<Events>
+										<Event name="OnChange">БухОстаткиСуммаПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</Table>
+						<UsualGroup name="ГруппаИтогиОстатки" id="114">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Итоги (остатки)</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Итоги (остатки)</v8:content>
+								</v8:item>
+							</ToolTip>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаИтогиОстаткиExtendedTooltip" id="163"/>
+							<ChildItems>
+								<LabelDecoration name="Декорация1" id="119">
+									<HorizontalStretch>true</HorizontalStretch>
+									<ContextMenu name="Декорация1КонтекстноеМеню" id="120"/>
+									<ExtendedTooltip name="Декорация1ExtendedTooltip" id="164"/>
+								</LabelDecoration>
+								<UsualGroup name="ИтогоКОплате" id="111">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Итого к оплате</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Итого к оплате</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<BackColor>style:ИтогиФонГруппы</BackColor>
+									<ExtendedTooltip name="ИтогоКОплатеExtendedTooltip" id="165"/>
+									<ChildItems>
+										<InputField name="БухОстаткиИтогСуммаКОплате" id="100">
+											<DataPath>СуммаКОплате</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Итого оплатить</v8:content>
+												</v8:item>
+											</Title>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<Width>12</Width>
+											<Format>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ЧДЦ=2; ЧН=</v8:content>
+												</v8:item>
+											</Format>
+											<ContextMenu name="БухОстаткиИтогСуммаКОплатеКонтекстноеМеню" id="101"/>
+											<ExtendedTooltip name="БухОстаткиИтогСуммаКОплатеExtendedTooltip" id="166"/>
+										</InputField>
+										<LabelField name="ВалютаРегламентированногоУчетаБухОстатки" id="112">
+											<DataPath>ВалютаРегламентированногоУчета</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<HorizontalAlign>Left</HorizontalAlign>
+											<Width>4</Width>
+											<HorizontalStretch>false</HorizontalStretch>
+											<ContextMenu name="ВалютаРегламентированногоУчетаБухОстаткиКонтекстноеМеню" id="113"/>
+											<ExtendedTooltip name="ВалютаРегламентированногоУчетаБухОстаткиExtendedTooltip" id="167"/>
+										</LabelField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаПлатежныеПоручения" id="44">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Платежные поручения</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Платежные поручения</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаПлатежныеПорученияExtendedTooltip" id="168"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаСформированныеПлатежныеПоручения" id="106">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сформированные платежные поручения</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сформированные платежные поручения</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаСформированныеПлатежныеПорученияExtendedTooltip" id="169"/>
+							<ChildItems>
+								<Table name="ПлатежныеПоручения" id="45">
+									<ChangeRowSet>false</ChangeRowSet>
+									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<EnableStartDrag>true</EnableStartDrag>
+									<EnableDrag>true</EnableDrag>
+									<DataPath>Объект.ПлатежныеПоручения</DataPath>
+									<RowPictureDataPath>Объект.ПлатежныеПоручения.Картинка</RowPictureDataPath>
+									<RowsPicture>
+										<xr:Ref>CommonPicture.ДокументПроведен</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+										<xr:TransparentPixel x="12" y="0"/>
+									</RowsPicture>
+									<CommandSet>
+										<ExcludedCommand>Copy</ExcludedCommand>
+										<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+										<ExcludedCommand>Delete</ExcludedCommand>
+										<ExcludedCommand>EndEdit</ExcludedCommand>
+										<ExcludedCommand>Add</ExcludedCommand>
+									</CommandSet>
+									<SearchStringLocation>None</SearchStringLocation>
+									<ViewStatusLocation>None</ViewStatusLocation>
+									<SearchControlLocation>None</SearchControlLocation>
+									<RowFilter xsi:nil="true"/>
+									<ContextMenu name="ПлатежныеПорученияКонтекстноеМеню" id="46"/>
+									<AutoCommandBar name="ПлатежныеПорученияКоманднаяПанель" id="47">
+										<Autofill>false</Autofill>
+										<ChildItems>
+											<Button name="ПлатежныеПорученияИзменить" id="107">
+												<Type>CommandBarButton</Type>
+												<OnlyInAllActions>true</OnlyInAllActions>
+												<CommandName>Form.Item.ПлатежныеПоручения.StandardCommand.Change</CommandName>
+												<ExtendedTooltip name="ПлатежныеПорученияИзменитьExtendedTooltip" id="170"/>
+											</Button>
+											<Button name="ПлатежныеПорученияПереместитьВверх" id="88">
+												<Type>CommandBarButton</Type>
+												<OnlyInAllActions>true</OnlyInAllActions>
+												<CommandName>Form.Item.БухОстатки.StandardCommand.MoveUp</CommandName>
+												<ExtendedTooltip name="ПлатежныеПорученияПереместитьВверхExtendedTooltip" id="171"/>
+											</Button>
+											<Button name="ПлатежныеПорученияПереместитьВниз" id="89">
+												<Type>CommandBarButton</Type>
+												<OnlyInAllActions>true</OnlyInAllActions>
+												<CommandName>Form.Item.БухОстатки.StandardCommand.MoveDown</CommandName>
+												<ExtendedTooltip name="ПлатежныеПорученияПереместитьВнизExtendedTooltip" id="172"/>
+											</Button>
+											<Button name="ПлатежныеПорученияСортироватьСписокПоВозрастанию" id="90">
+												<Type>CommandBarButton</Type>
+												<OnlyInAllActions>true</OnlyInAllActions>
+												<CommandName>Form.Item.БухОстатки.StandardCommand.SortListAsc</CommandName>
+												<ExtendedTooltip name="ПлатежныеПорученияСортироватьСписокПоВозрастаниюExtendedTooltip" id="173"/>
+											</Button>
+											<Button name="ПлатежныеПорученияСортироватьСписокПоУбыванию" id="91">
+												<Type>CommandBarButton</Type>
+												<OnlyInAllActions>true</OnlyInAllActions>
+												<CommandName>Form.Item.БухОстатки.StandardCommand.SortListDesc</CommandName>
+												<ExtendedTooltip name="ПлатежныеПорученияСортироватьСписокПоУбываниюExtendedTooltip" id="174"/>
+											</Button>
+											<Button name="ПлатежныеПорученияПлатежныеПорученияНайтиВСписке" id="110">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ПлатежныеПорученияНайтиВСписке</CommandName>
+												<ExtendedTooltip name="ПлатежныеПорученияПлатежныеПорученияНайтиВСпискеExtendedTooltip" id="175"/>
+											</Button>
+										</ChildItems>
+									</AutoCommandBar>
+									<ExtendedTooltip name="ПлатежныеПорученияExtendedTooltip" id="176"/>
+									<SearchStringAddition name="ПлатежныеПорученияСтрокаПоиска" id="212">
+										<AdditionSource>
+											<Item>ПлатежныеПоручения</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ПлатежныеПорученияСтрокаПоискаКонтекстноеМеню" id="213"/>
+										<ExtendedTooltip name="ПлатежныеПорученияСтрокаПоискаРасширеннаяПодсказка" id="214"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="ПлатежныеПорученияСостояниеПросмотра" id="215">
+										<AdditionSource>
+											<Item>ПлатежныеПоручения</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ПлатежныеПорученияСостояниеПросмотраКонтекстноеМеню" id="216"/>
+										<ExtendedTooltip name="ПлатежныеПорученияСостояниеПросмотраРасширеннаяПодсказка" id="217"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="ПлатежныеПорученияУправлениеПоиском" id="218">
+										<AdditionSource>
+											<Item>ПлатежныеПоручения</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="ПлатежныеПорученияУправлениеПоискомКонтекстноеМеню" id="219"/>
+										<ExtendedTooltip name="ПлатежныеПорученияУправлениеПоискомРасширеннаяПодсказка" id="220"/>
+									</SearchControlAddition>
+									<Events>
+										<Event name="BeforeRowChange">ПлатежныеПорученияПередНачаломИзменения</Event>
+									</Events>
+									<ChildItems>
+										<InputField name="ПлатежныеПорученияДата" id="80">
+											<DataPath>Объект.ПлатежныеПоручения.Дата</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<FixingInTable>Left</FixingInTable>
+											<Width>7</Width>
+											<HorizontalStretch>false</HorizontalStretch>
+											<Format>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ДФ=dd.MM.yy</v8:content>
+												</v8:item>
+											</Format>
+											<EditFormat>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ДФ=dd.MM.yy</v8:content>
+												</v8:item>
+											</EditFormat>
+											<ContextMenu name="ПлатежныеПорученияДатаКонтекстноеМеню" id="81"/>
+											<ExtendedTooltip name="ПлатежныеПорученияДатаExtendedTooltip" id="177"/>
+										</InputField>
+										<InputField name="ПлатежныеПорученияНомер" id="78">
+											<DataPath>Объект.ПлатежныеПоручения.Номер</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<FixingInTable>Left</FixingInTable>
+											<HorizontalStretch>false</HorizontalStretch>
+											<ContextMenu name="ПлатежныеПорученияНомерКонтекстноеМеню" id="79"/>
+											<ExtendedTooltip name="ПлатежныеПорученияНомерExtendedTooltip" id="178"/>
+										</InputField>
+										<InputField name="ПлатежныеПорученияСуммаДокумента" id="66">
+											<DataPath>Объект.ПлатежныеПоручения.СуммаДокумента</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<FixingInTable>Left</FixingInTable>
+											<Width>10</Width>
+											<ContextMenu name="ПлатежныеПорученияСуммаДокументаКонтекстноеМеню" id="67"/>
+											<ExtendedTooltip name="ПлатежныеПорученияСуммаДокументаExtendedTooltip" id="179"/>
+										</InputField>
+										<ColumnGroup name="ГруппаРеквизитыДокумента" id="82">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Реквизиты документа</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Реквизиты документа</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="ГруппаРеквизитыДокументаExtendedTooltip" id="180"/>
+											<ChildItems>
+												<InputField name="ПлатежныеПорученияНазначениеПлатежа" id="68">
+													<DataPath>Объект.ПлатежныеПоручения.НазначениеПлатежа</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Реквизиты документа</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Назначение платежа</v8:content>
+														</v8:item>
+													</ToolTip>
+													<EditMode>EnterOnInput</EditMode>
+													<Width>30</Width>
+													<InputHint>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Назначение платежа</v8:content>
+														</v8:item>
+													</InputHint>
+													<ContextMenu name="ПлатежныеПорученияНазначениеПлатежаКонтекстноеМеню" id="69"/>
+													<ExtendedTooltip name="ПлатежныеПорученияНазначениеПлатежаExtendedTooltip" id="181"/>
+												</InputField>
+												<ColumnGroup name="ГруппаРеквизитыПлатежаВБюджет" id="83">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Реквизиты платежа в бюджет</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Реквизиты платежа в бюджет</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Group>Horizontal</Group>
+													<ExtendedTooltip name="ГруппаРеквизитыПлатежаВБюджетExtendedTooltip" id="182"/>
+													<ChildItems>
+														<InputField name="ПлатежныеПорученияКодБК" id="54">
+															<DataPath>Объект.ПлатежныеПоручения.КодБК</DataPath>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>КБК</v8:content>
+																</v8:item>
+															</ToolTip>
+															<EditMode>EnterOnInput</EditMode>
+															<ShowInHeader>false</ShowInHeader>
+															<ShowInFooter>false</ShowInFooter>
+															<InputHint>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>КБК</v8:content>
+																</v8:item>
+															</InputHint>
+															<ContextMenu name="ПлатежныеПорученияКодБККонтекстноеМеню" id="55"/>
+															<ExtendedTooltip name="ПлатежныеПорученияКодБКExtendedTooltip" id="183"/>
+														</InputField>
+														<InputField name="ПлатежныеПорученияПоказательПериода" id="60">
+															<DataPath>Объект.ПлатежныеПоручения.ПоказательПериода</DataPath>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Показатель периода</v8:content>
+																</v8:item>
+															</ToolTip>
+															<EditMode>EnterOnInput</EditMode>
+															<ShowInHeader>false</ShowInHeader>
+															<ShowInFooter>false</ShowInFooter>
+															<InputHint>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Показатель периода</v8:content>
+																</v8:item>
+															</InputHint>
+															<ContextMenu name="ПлатежныеПорученияПоказательПериодаКонтекстноеМеню" id="61"/>
+															<ExtendedTooltip name="ПлатежныеПорученияПоказательПериодаExtendedTooltip" id="184"/>
+														</InputField>
+														<InputField name="ПлатежныеПорученияСтатусСоставителя" id="58">
+															<DataPath>Объект.ПлатежныеПоручения.СтатусСоставителя</DataPath>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Статус составителя</v8:content>
+																</v8:item>
+															</ToolTip>
+															<EditMode>EnterOnInput</EditMode>
+															<ShowInHeader>false</ShowInHeader>
+															<ShowInFooter>false</ShowInFooter>
+															<InputHint>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Статус составителя</v8:content>
+																</v8:item>
+															</InputHint>
+															<ContextMenu name="ПлатежныеПорученияСтатусСоставителяКонтекстноеМеню" id="59"/>
+															<ExtendedTooltip name="ПлатежныеПорученияСтатусСоставителяExtendedTooltip" id="185"/>
+														</InputField>
+														<InputField name="ПлатежныеПорученияКодОКАТО" id="56">
+															<DataPath>Объект.ПлатежныеПоручения.КодОКАТО</DataPath>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>ОКАТО</v8:content>
+																</v8:item>
+															</ToolTip>
+															<EditMode>EnterOnInput</EditMode>
+															<ShowInHeader>false</ShowInHeader>
+															<ShowInFooter>false</ShowInFooter>
+															<InputHint>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>ОКАТО</v8:content>
+																</v8:item>
+															</InputHint>
+															<ContextMenu name="ПлатежныеПорученияКодОКАТОКонтекстноеМеню" id="57"/>
+															<ExtendedTooltip name="ПлатежныеПорученияКодОКАТОExtendedTooltip" id="186"/>
+														</InputField>
+													</ChildItems>
+												</ColumnGroup>
+											</ChildItems>
+										</ColumnGroup>
+										<ColumnGroup name="ГруппаПолучатель" id="84">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Получатель</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Получатель</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="ГруппаПолучательExtendedTooltip" id="187"/>
+											<ChildItems>
+												<InputField name="ПлатежныеПорученияКонтрагент" id="70">
+													<DataPath>Объект.ПлатежныеПоручения.Контрагент</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Контрагент / расч.счет</v8:content>
+														</v8:item>
+													</Title>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ПлатежныеПорученияКонтрагентКонтекстноеМеню" id="71"/>
+													<ExtendedTooltip name="ПлатежныеПорученияКонтрагентExtendedTooltip" id="188"/>
+												</InputField>
+												<InputField name="ПлатежныеПорученияСчетКонтрагента" id="72">
+													<DataPath>Объект.ПлатежныеПоручения.СчетКонтрагента</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ShowInHeader>false</ShowInHeader>
+													<ShowInFooter>false</ShowInFooter>
+													<ContextMenu name="ПлатежныеПорученияСчетКонтрагентаКонтекстноеМеню" id="73"/>
+													<ExtendedTooltip name="ПлатежныеПорученияСчетКонтрагентаExtendedTooltip" id="189"/>
+												</InputField>
+											</ChildItems>
+										</ColumnGroup>
+										<ColumnGroup name="ГруппаИННКПППолучателя" id="86">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ИНН/КПП получателя</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ИНН/КПП получателя</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="ГруппаИННКПППолучателяExtendedTooltip" id="190"/>
+											<ChildItems>
+												<InputField name="ПлатежныеПорученияИННПолучателя" id="74">
+													<DataPath>Объект.ПлатежныеПоручения.ИННПолучателя</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>ИНН / КПП получателя</v8:content>
+														</v8:item>
+													</Title>
+													<EditMode>EnterOnInput</EditMode>
+													<Width>22</Width>
+													<ContextMenu name="ПлатежныеПорученияИННПолучателяКонтекстноеМеню" id="75"/>
+													<ExtendedTooltip name="ПлатежныеПорученияИННПолучателяExtendedTooltip" id="191"/>
+												</InputField>
+												<InputField name="ПлатежныеПорученияКПППолучателя" id="76">
+													<DataPath>Объект.ПлатежныеПоручения.КПППолучателя</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ShowInHeader>false</ShowInHeader>
+													<ShowInFooter>false</ShowInFooter>
+													<ContextMenu name="ПлатежныеПорученияКПППолучателяКонтекстноеМеню" id="77"/>
+													<ExtendedTooltip name="ПлатежныеПорученияКПППолучателяExtendedTooltip" id="192"/>
+												</InputField>
+											</ChildItems>
+										</ColumnGroup>
+										<ColumnGroup name="ГруппаИННКПППлательщика" id="85">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ИНН/КПП плательщика</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ИНН/КПП плательщика</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="ГруппаИННКПППлательщикаExtendedTooltip" id="193"/>
+											<ChildItems>
+												<InputField name="ПлатежныеПорученияИННПлательщика" id="62">
+													<DataPath>Объект.ПлатежныеПоручения.ИННПлательщика</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>ИНН / КПП плательщика</v8:content>
+														</v8:item>
+													</Title>
+													<EditMode>EnterOnInput</EditMode>
+													<Width>22</Width>
+													<ContextMenu name="ПлатежныеПорученияИННПлательщикаКонтекстноеМеню" id="63"/>
+													<ExtendedTooltip name="ПлатежныеПорученияИННПлательщикаExtendedTooltip" id="194"/>
+												</InputField>
+												<InputField name="ПлатежныеПорученияКПППлательщика" id="64">
+													<DataPath>Объект.ПлатежныеПоручения.КПППлательщика</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ShowInHeader>false</ShowInHeader>
+													<ShowInFooter>false</ShowInFooter>
+													<ContextMenu name="ПлатежныеПорученияКПППлательщикаКонтекстноеМеню" id="65"/>
+													<ExtendedTooltip name="ПлатежныеПорученияКПППлательщикаExtendedTooltip" id="195"/>
+												</InputField>
+											</ChildItems>
+										</ColumnGroup>
+									</ChildItems>
+								</Table>
+								<UsualGroup name="ГруппаИтогиПлатежныеПоручения" id="129">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Итоги (платежные поручения)</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Итоги (остатки)</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>true</HorizontalStretch>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаИтогиПлатежныеПорученияExtendedTooltip" id="196"/>
+									<ChildItems>
+										<LabelDecoration name="Декорация2" id="130">
+											<HorizontalStretch>true</HorizontalStretch>
+											<ContextMenu name="Декорация2КонтекстноеМеню" id="131"/>
+											<ExtendedTooltip name="Декорация2ExtendedTooltip" id="197"/>
+										</LabelDecoration>
+										<UsualGroup name="ИтогоПоПлатежнымПоручениям" id="132">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Итого по платежным поручениям</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Итого по платежным поручениям</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Horizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<BackColor>style:ИтогиФонГруппы</BackColor>
+											<ExtendedTooltip name="ИтогоПоПлатежнымПоручениямExtendedTooltip" id="198"/>
+											<ChildItems>
+												<InputField name="ПлатежныеПорученияИтогСуммаДокумента" id="102">
+													<DataPath>Объект.ПлатежныеПоручения.TotalСуммаДокумента</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Итого на сумму</v8:content>
+														</v8:item>
+													</Title>
+													<HorizontalAlign>Right</HorizontalAlign>
+													<Width>12</Width>
+													<Format>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>ЧДЦ=2; ЧН=</v8:content>
+														</v8:item>
+													</Format>
+													<ContextMenu name="ПлатежныеПорученияИтогСуммаДокументаКонтекстноеМеню" id="103"/>
+													<ExtendedTooltip name="ПлатежныеПорученияИтогСуммаДокументаExtendedTooltip" id="199"/>
+												</InputField>
+												<LabelField name="ВалютаРегламентированногоУчетаПлатежныеПоручения" id="135">
+													<DataPath>ВалютаРегламентированногоУчета</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<HorizontalAlign>Left</HorizontalAlign>
+													<Width>4</Width>
+													<HorizontalStretch>false</HorizontalStretch>
+													<ContextMenu name="ВалютаРегламентированногоУчетаПлатежныеПорученияКонтекстноеМеню" id="136"/>
+													<ExtendedTooltip name="ВалютаРегламентированногоУчетаПлатежныеПорученияExtendedTooltip" id="200"/>
+												</LabelField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ФормированиеПлатежныхПорученийНаУплатуНалогов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Columns>
+				<AdditionalColumns table="Объект.ПлатежныеПоручения">
+					<Column name="Картинка" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Картинка</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:decimal</v8:Type>
+							<v8:NumberQualifiers>
+								<v8:Digits>10</v8:Digits>
+								<v8:FractionDigits>0</v8:FractionDigits>
+								<v8:AllowedSign>Any</v8:AllowedSign>
+							</v8:NumberQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+				<AdditionalColumns table="Объект.БухОстатки">
+					<Column name="Субконто1Доступность" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Субконто1 доступность</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+					<Column name="Субконто2Доступность" id="2">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Субконто2 доступность</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+					<Column name="Субконто3Доступность" id="3">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Субконто3 доступность</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+					<Column name="СчетПредставление" id="4">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Представление счета учета</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="СчетУчетПоПодразделениям" id="5">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Счет учета (учет по подразделениям)</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+			</Columns>
+		</Attribute>
+		<Attribute name="ВалютаРегламентированногоУчета" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Валюта регламентированного учета</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Валюты</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СуммаКОплате" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма к оплате</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>БухОстаткиСубконто2</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.БухОстатки.Субконто2Доступность</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Видимость</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:use>false</dcscor:use>
+						<dcscor:parameter>ТолькоПросмотр</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>БухОстаткиСубконто3</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.БухОстатки.Субконто3Доступность</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Видимость</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:use>false</dcscor:use>
+						<dcscor:parameter>ТолькоПросмотр</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>БухОстаткиСчетУчета</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.БухОстатки.СчетУчета</dcsset:left>
+						<dcsset:comparisonType>Filled</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Текст</dcscor:parameter>
+						<dcscor:value xsi:type="dcscor:Field">Объект.БухОстатки.СчетПредставление</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>БухОстаткиПодразделение</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.БухОстатки.СчетУчетПоПодразделениям</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Видимость</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>БухОстаткиПодразделение</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.БухОстатки.СчетУчетПоПодразделениям</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.БухОстатки.Подразделение</dcsset:left>
+						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Текст</dcscor:parameter>
+						<dcscor:value xsi:type="v8:LocalStringType">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>&lt;Подразделение&gt;</v8:content>
+							</v8:item>
+						</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:use>false</dcscor:use>
+						<dcscor:parameter>Видимость</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="БухОстаткиЗаполнить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>БухОстаткиЗаполнить</Action>
+		</Command>
+		<Command name="БухОстаткиОтметитьВсе" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметить все</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметить все</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.CheckAll</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>БухОстаткиОтметитьВсе</Action>
+		</Command>
+		<Command name="БухОстаткиСнятьВсе" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять все</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять все</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.UncheckAll</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>БухОстаткиСнятьВсе</Action>
+		</Command>
+		<Command name="Сформировать" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Сформировать</Action>
+		</Command>
+		<Command name="ПлатежныеПорученияНайтиВСписке" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Найти в списке</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Найти в списке</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.КнопкаНайтиВСписке</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>ПлатежныеПорученияНайтиВСписке</Action>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="Организация">
+			<Type>
+				<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+			</Type>
+			<KeyParameter>true</KeyParameter>
+		</Parameter>
+		<Parameter name="ОписаниеДействия">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="ДатаОстатков">
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="Платежи">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="СчетОрганизации">
+			<Type>
+				<v8:Type>cfg:CatalogRef.БанковскиеСчета</v8:Type>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>
